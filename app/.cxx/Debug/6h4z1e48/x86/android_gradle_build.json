@@ -1,0 +1,40 @@
+{
+  "stringTable": {},
+  "buildFiles": [
+    "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov81\\app\\src\\main\\jni\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\cmake\\3.10.2.4988404\\bin\\ninja.exe",
+      "-C",
+      "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov81\\app\\.cxx\\Debug\\6h4z1e48\\x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\cmake\\3.10.2.4988404\\bin\\ninja.exe",
+    "-C",
+    "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov81\\app\\.cxx\\Debug\\6h4z1e48\\x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "yolov8ncnn-Debug-x86": {
+      "buildCommandComponents": [
+        "C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\cmake\\3.10.2.4988404\\bin\\ninja.exe",
+        "-C",
+        "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov81\\app\\.cxx\\Debug\\6h4z1e48\\x86",
+        "yolov8ncnn"
+      ],
+      "buildType": "debug",
+      "abi": "x86",
+      "artifactName": "yolov8ncnn",
+      "output": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov81\\app\\build\\intermediates\\cxx\\Debug\\6h4z1e48\\obj\\x86\\libyolov8ncnn.so",
+      "runtimeFiles": []
+    }
+  },
+  "toolchains": {},
+  "cFileExtensions": [],
+  "cppFileExtensions": [
+    "cpp"
+  ]
+}

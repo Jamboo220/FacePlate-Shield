@@ -1,0 +1,1 @@
+C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\ncnn2024-android-yolov8\app\build\intermediates\cxx\Debug\1b6q4ks5\obj\x86

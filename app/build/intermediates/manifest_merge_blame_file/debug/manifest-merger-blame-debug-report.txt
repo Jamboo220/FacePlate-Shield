@@ -1,0 +1,93 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.tencent.yolov8ncnn"
+4    android:targetSdkVersion="32"
+5    android:versionCode="2"
+6    android:versionName="1.2" >
+7
+8    <uses-sdk
+9        android:minSdkVersion="24"
+9-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml
+10        android:targetSdkVersion="32" />
+10-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml
+11
+12    <uses-permission android:name="android.permission.CAMERA" />
+12-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:7:5-65
+12-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:7:22-62
+13    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+13-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:8:5-81
+13-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:8:22-78
+14    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+14-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:9:5-80
+14-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:9:22-77
+15
+16    <uses-feature android:name="android.hardware.camera2.full" />
+16-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:10:5-66
+16-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:10:19-63
+17
+18    <application
+18-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:12:5-33:19
+19        android:allowBackup="true"
+19-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:15:9-35
+20        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+20-->[androidx.core:core:1.8.0] C:\Users\jamboo\.gradle\caches\transforms-3\d63c99952dd814cb712dbec7fd24562c\transformed\core-1.8.0\AndroidManifest.xml:24:18-86
+21        android:debuggable="true"
+22        android:extractNativeLibs="true"
+22-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:16:9-41
+23        android:fullBackupContent="true"
+23-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:17:9-41
+24        android:icon="@mipmap/ic_launcher"
+24-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:13:9-43
+25        android:label="@string/app_name"
+25-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:14:9-41
+26        android:testOnly="true" >
+27        <activity
+27-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:19:9-31:20
+28            android:name="com.tencent.yolov8ncnn.MainActivity"
+28-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:19:19-46
+29            android:exported="true"
+29-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:23:19-42
+30            android:hardwareAccelerated="true"
+30-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:24:19-53
+31            android:label="@string/app_name"
+31-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:20:19-51
+32            android:screenOrientation="portrait"
+32-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:22:19-55
+33            android:theme="@style/AppTheme.NoTitle" >
+33-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:21:19-58
+34            <intent-filter>
+34-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:26:13-29:29
+35                <action android:name="android.intent.action.MAIN" />
+35-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:27:17-69
+35-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:27:25-66
+36
+37                <category android:name="android.intent.category.LAUNCHER" />
+37-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:28:17-77
+37-->C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\AndroidManifest.xml:28:27-74
+38            </intent-filter>
+39        </activity>
+40
+41        <provider
+41-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jamboo\.gradle\caches\transforms-3\8ed4a2b5686b5f314172c662c55915c3\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+42            android:name="androidx.startup.InitializationProvider"
+42-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jamboo\.gradle\caches\transforms-3\8ed4a2b5686b5f314172c662c55915c3\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+43            android:authorities="com.tencent.yolov8ncnn.androidx-startup"
+43-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jamboo\.gradle\caches\transforms-3\8ed4a2b5686b5f314172c662c55915c3\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+44            android:exported="false" >
+44-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jamboo\.gradle\caches\transforms-3\8ed4a2b5686b5f314172c662c55915c3\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+45            <meta-data
+45-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jamboo\.gradle\caches\transforms-3\8ed4a2b5686b5f314172c662c55915c3\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+46                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+46-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jamboo\.gradle\caches\transforms-3\8ed4a2b5686b5f314172c662c55915c3\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+47                android:value="androidx.startup" />
+47-->[androidx.emoji2:emoji2:1.2.0] C:\Users\jamboo\.gradle\caches\transforms-3\8ed4a2b5686b5f314172c662c55915c3\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+48            <meta-data
+48-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\jamboo\.gradle\caches\transforms-3\9304013733b446177d238c201938c673\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+49                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+49-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\jamboo\.gradle\caches\transforms-3\9304013733b446177d238c201938c673\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+50                android:value="androidx.startup" />
+50-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\jamboo\.gradle\caches\transforms-3\9304013733b446177d238c201938c673\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+51        </provider>
+52    </application>
+53
+54</manifest>

@@ -1,0 +1,5 @@
+# ninja log v5
+7	1338	779188939	CMakeFiles/yolov8ncnn.dir/ndkcamera.cpp.o	2827ca269ffcf3b4
+13	1423	779188939	CMakeFiles/yolov8ncnn.dir/yolov8ncnn.cpp.o	f7a47620de413533
+1	1493	779188939	CMakeFiles/yolov8ncnn.dir/yolo.cpp.o	ee4626d833c4a98c
+1493	2461	779188940	C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/ncnn2024-android-yolov8/app/build/intermediates/cmake/debug/obj/x86_64/libyolov8ncnn.so	27833e769fc0c367

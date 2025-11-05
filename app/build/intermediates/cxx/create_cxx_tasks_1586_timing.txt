@@ -1,0 +1,25 @@
+# C/C++ build system timings
+create_cxx_tasks
+  create-initial-cxx-model
+    create-module-model
+      create-cmake-model 193ms
+    create-module-model completed in 196ms
+    create-module-model
+      create-cmake-model 184ms
+    create-module-model completed in 186ms
+    [gap of 10ms]
+  create-initial-cxx-model completed in 404ms
+create_cxx_tasks completed in 405ms
+
+# C/C++ build system timings
+create_cxx_tasks
+  create-initial-cxx-model
+    create-module-model
+      create-cmake-model 164ms
+    create-module-model completed in 166ms
+    create-module-model
+      create-cmake-model 198ms
+    create-module-model completed in 200ms
+  create-initial-cxx-model completed in 380ms
+create_cxx_tasks completed in 380ms
+

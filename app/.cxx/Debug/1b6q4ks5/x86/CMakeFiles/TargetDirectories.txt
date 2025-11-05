@@ -1,0 +1,3 @@
+C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/ncnn2024-android-yolov8/app/.cxx/Debug/1b6q4ks5/x86/CMakeFiles/yolov8ncnn.dir
+C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/ncnn2024-android-yolov8/app/.cxx/Debug/1b6q4ks5/x86/CMakeFiles/edit_cache.dir
+C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/ncnn2024-android-yolov8/app/.cxx/Debug/1b6q4ks5/x86/CMakeFiles/rebuild_cache.dir

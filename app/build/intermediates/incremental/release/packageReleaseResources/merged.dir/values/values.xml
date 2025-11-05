@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="cpugpu_array">
+        <item>CPU</item>
+        <item>GPU</item>
+    </string-array>
+    <string-array name="model_array">
+        <item>SafeDetect</item>
+        <item>best</item>
+    </string-array>
+    <string-array name="resolution_array">
+        <item>720P (1280×720)</item>
+        <item>1080P (1920×1080)</item>
+        <item>2K (2560×1440)</item>
+        <item>4K (3840×2160)</item>
+    </string-array>
+    <color name="accent">#FF9800</color>
+    <color name="black">#000000</color>
+    <color name="green">#00FF00</color>
+    <color name="grey">#cccccc</color>
+    <color name="orange">#FF5722</color>
+    <color name="primary">#FF5722</color>
+    <color name="primary_dark">#E64A19</color>
+    <color name="red">#FF0000</color>
+    <color name="transparent_black">#80000000</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">FacePlate Shield</string>
+    <string name="capture_photo">拍照</string>
+    <string name="photo_capture_failed">拍照失败</string>
+    <string name="photo_captured">照片已保存</string>
+    <string name="switch_camera">切换摄像头</string>
+    <string name="title_yolo_detection">BlurNet</string>
+    <string name="toggle_inference_off">推理已关闭</string>
+    <string name="toggle_inference_on">推理已开启</string>
+    <style name="AppTheme.NoTitle" parent="android:Theme.Light.NoTitleBar">
+        
+    </style>
+</resources>

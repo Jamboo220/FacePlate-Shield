@@ -1,0 +1,898 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeDetermineSystem.cmake:200 (message)"
+      - "CMakeLists.txt:1 (project)"
+    message: |
+      The target system is: Android - 24 - x86_64
+      The host system is: Windows - 10.0.26100 - AMD64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:1 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/bin/clang.exe 
+      Build flags: 
+      Id flags: -c;--target=x86_64-none-linux-android24 
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CMakeCCompilerId.o"
+      
+      The C compiler identification is Clang, found in:
+        C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/3.31.0/CompilerIdC/CMakeCCompilerId.o
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:1 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/bin/clang++.exe 
+      Build flags: 
+      Id flags: -c;--target=x86_64-none-linux-android24 
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CMakeCXXCompilerId.o"
+      
+      The CXX compiler identification is Clang, found in:
+        C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/3.31.0/CompilerIdCXX/CMakeCXXCompilerId.o
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:1 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-zzv7wt"
+      binary: "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-zzv7wt"
+    cmakeVariables:
+      ANDROID_ABI: "x86_64"
+      ANDROID_ARM_MODE: "thumb"
+      ANDROID_ARM_NEON: "FALSE"
+      ANDROID_PLATFORM: "android-24"
+      ANDROID_TOOLCHAIN: "clang"
+      CMAKE_ANDROID_STL_TYPE: "c++_static"
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS-NOTFOUND"
+      CMAKE_CXX_COMPILER_EXTERNAL_TOOLCHAIN: ""
+      CMAKE_CXX_COMPILER_TARGET: "x86_64-none-linux-android24"
+      CMAKE_C_COMPILER_EXTERNAL_TOOLCHAIN: ""
+      CMAKE_C_COMPILER_TARGET: "x86_64-none-linux-android24"
+      CMAKE_C_FLAGS: "-DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -fexceptions"
+      CMAKE_EXE_LINKER_FLAGS: "-Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--fatal-warnings -Qunused-arguments -Wl,--no-undefined  -Wl,--gc-sections"
+      CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
+      CMAKE_SYSROOT: "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-zzv7wt'
+        
+        Run Build Command(s): C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\cmake\\3.31.0\\bin\\ninja.exe -v cmTC_3b430
+        [1/2] C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=x86_64-none-linux-android24 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -fexceptions  -O2 -g -DNDEBUG -fPIE   -v -MD -MT CMakeFiles/cmTC_3b430.dir/CMakeCCompilerABI.c.o -MF CMakeFiles\\cmTC_3b430.dir\\CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_3b430.dir/CMakeCCompilerABI.c.o -c C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeCCompilerABI.c
+        Android (7714059, based on r416183c1) clang version 12.0.8 (https://android.googlesource.com/toolchain/llvm-project c935d99d7cf2016289302412d708641d52d2f7ee)
+        Target: x86_64-none-linux-android24
+        Thread model: posix
+        InstalledDir: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin
+        Found candidate GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/i686-linux-android\\4.9.x
+        Found candidate GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/x86_64-linux-android\\4.9.x
+        Selected GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/x86_64-linux-android/4.9.x
+        Candidate multilib: .;@m64
+        Selected multilib: .;@m64
+         (in-process)
+         "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin\\\\clang.exe" -cc1 -triple x86_64-none-linux-android24 -emit-obj --mrelax-relocations -mnoexecstack -disable-free -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=none -fno-rounding-math -mconstructor-aliases -munwind-tables -target-cpu x86-64 -target-feature +sse4.2 -target-feature +popcnt -target-feature +cx16 -tune-cpu generic -fno-split-dwarf-inlining -debug-info-kind=limited -dwarf-version=4 -debugger-tuning=gdb -v -ffunction-sections -fdata-sections -resource-dir "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8" -dependency-file "CMakeFiles\\\\cmTC_3b430.dir\\\\CMakeCCompilerABI.c.o.d" -MT CMakeFiles/cmTC_3b430.dir/CMakeCCompilerABI.c.o -sys-header-deps -D ANDROID -D _FORTIFY_SOURCE=2 -D NDEBUG -isysroot C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -internal-isystem C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/local/include -internal-isystem "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\include" -internal-externc-isystem C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/x86_64-linux-android -internal-externc-isystem C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/include -internal-externc-isystem C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include -O2 -Wformat -fdebug-compilation-dir "C:\\\\Users\\\\jamboo\\\\Desktop\\\\android_yolov8_ncnn\\\\ncnn-android-yolov8-main\\\\FacePlate Shield\\\\app\\\\.cxx\\\\Debug\\\\1mo6p265\\\\x86_64\\\\CMakeFiles\\\\CMakeScratch\\\\TryCompile-zzv7wt" -ferror-limit 19 -stack-protector 2 -fgnuc-version=4.2.1 -fexceptions -vectorize-loops -vectorize-slp -o CMakeFiles/cmTC_3b430.dir/CMakeCCompilerABI.c.o -x c C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeCCompilerABI.c
+        clang -cc1 version 12.0.8 based upon LLVM 12.0.8git default target x86_64-w64-windows-gnu
+        ignoring nonexistent directory "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/local/include
+         C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\lib64\\clang\\12.0.8\\include
+         C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/x86_64-linux-android
+         C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include
+        End of search list.
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=x86_64-none-linux-android24 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -fexceptions  -O2 -g -DNDEBUG -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--fatal-warnings -Qunused-arguments -Wl,--no-undefined  -Wl,--gc-sections -v CMakeFiles/cmTC_3b430.dir/CMakeCCompilerABI.c.o -o cmTC_3b430  -latomic -lm && cd ."
+        Android (7714059, based on r416183c1) clang version 12.0.8 (https://android.googlesource.com/toolchain/llvm-project c935d99d7cf2016289302412d708641d52d2f7ee)
+        Target: x86_64-none-linux-android24
+        Thread model: posix
+        InstalledDir: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin
+        Found candidate GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/i686-linux-android\\4.9.x
+        Found candidate GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/x86_64-linux-android\\4.9.x
+        Selected GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/x86_64-linux-android/4.9.x
+        Candidate multilib: .;@m64
+        Selected multilib: .;@m64
+         "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin\\\\ld" --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -pie -z noexecstack --warn-shared-textrel -z now -z relro --hash-style=gnu --enable-new-dtags --eh-frame-hdr -m elf_x86_64 -dynamic-linker /system/bin/linker64 -o cmTC_3b430 "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtbegin_dynamic.o" "-LC:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\x86_64" "-LC:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin/../lib/gcc/x86_64-linux-android/4.9.x" -LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24 -LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android -LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --fatal-warnings --no-undefined --gc-sections CMakeFiles/cmTC_3b430.dir/CMakeCCompilerABI.c.o -latomic -lm "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a" -l:libunwind.a -ldl -lc "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a" -l:libunwind.a -ldl "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtend_android.o"
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:1 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/local/include]
+          add: [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/lib64/clang/12.0.8/include]
+          add: [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/x86_64-linux-android]
+          add: [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include]
+        end of search list found
+        collapse include dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/local/include] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/local/include]
+        collapse include dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/lib64/clang/12.0.8/include] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/lib64/clang/12.0.8/include]
+        collapse include dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/x86_64-linux-android] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/x86_64-linux-android]
+        collapse include dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include]
+        implicit include dirs: [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/local/include;C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/lib64/clang/12.0.8/include;C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/x86_64-linux-android;C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:1 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        ignore line: [Change Dir: 'C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-zzv7wt']
+        ignore line: []
+        ignore line: [Run Build Command(s): C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\cmake\\3.31.0\\bin\\ninja.exe -v cmTC_3b430]
+        ignore line: [[1/2] C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=x86_64-none-linux-android24 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -fexceptions  -O2 -g -DNDEBUG -fPIE   -v -MD -MT CMakeFiles/cmTC_3b430.dir/CMakeCCompilerABI.c.o -MF CMakeFiles\\cmTC_3b430.dir\\CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_3b430.dir/CMakeCCompilerABI.c.o -c C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeCCompilerABI.c]
+        ignore line: [Android (7714059  based on r416183c1) clang version 12.0.8 (https://android.googlesource.com/toolchain/llvm-project c935d99d7cf2016289302412d708641d52d2f7ee)]
+        ignore line: [Target: x86_64-none-linux-android24]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin]
+        ignore line: [Found candidate GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/i686-linux-android\\4.9.x]
+        ignore line: [Found candidate GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/x86_64-linux-android\\4.9.x]
+        ignore line: [Selected GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/x86_64-linux-android/4.9.x]
+        ignore line: [Candidate multilib: .]
+        ignore line: [@m64]
+        ignore line: [Selected multilib: .]
+        ignore line: [@m64]
+        ignore line: [ (in-process)]
+        ignore line: [ "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin\\\\clang.exe" -cc1 -triple x86_64-none-linux-android24 -emit-obj --mrelax-relocations -mnoexecstack -disable-free -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=none -fno-rounding-math -mconstructor-aliases -munwind-tables -target-cpu x86-64 -target-feature +sse4.2 -target-feature +popcnt -target-feature +cx16 -tune-cpu generic -fno-split-dwarf-inlining -debug-info-kind=limited -dwarf-version=4 -debugger-tuning=gdb -v -ffunction-sections -fdata-sections -resource-dir "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8" -dependency-file "CMakeFiles\\\\cmTC_3b430.dir\\\\CMakeCCompilerABI.c.o.d" -MT CMakeFiles/cmTC_3b430.dir/CMakeCCompilerABI.c.o -sys-header-deps -D ANDROID -D _FORTIFY_SOURCE=2 -D NDEBUG -isysroot C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -internal-isystem C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/local/include -internal-isystem "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\include" -internal-externc-isystem C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/x86_64-linux-android -internal-externc-isystem C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/include -internal-externc-isystem C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include -O2 -Wformat -fdebug-compilation-dir "C:\\\\Users\\\\jamboo\\\\Desktop\\\\android_yolov8_ncnn\\\\ncnn-android-yolov8-main\\\\FacePlate Shield\\\\app\\\\.cxx\\\\Debug\\\\1mo6p265\\\\x86_64\\\\CMakeFiles\\\\CMakeScratch\\\\TryCompile-zzv7wt" -ferror-limit 19 -stack-protector 2 -fgnuc-version=4.2.1 -fexceptions -vectorize-loops -vectorize-slp -o CMakeFiles/cmTC_3b430.dir/CMakeCCompilerABI.c.o -x c C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeCCompilerABI.c]
+        ignore line: [clang -cc1 version 12.0.8 based upon LLVM 12.0.8git default target x86_64-w64-windows-gnu]
+        ignore line: [ignoring nonexistent directory "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/local/include]
+        ignore line: [ C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\lib64\\clang\\12.0.8\\include]
+        ignore line: [ C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/x86_64-linux-android]
+        ignore line: [ C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include]
+        ignore line: [End of search list.]
+        ignore line: [[2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=x86_64-none-linux-android24 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -fexceptions  -O2 -g -DNDEBUG -Wl --build-id=sha1 -Wl --no-rosegment -Wl --fatal-warnings -Qunused-arguments -Wl --no-undefined  -Wl --gc-sections -v CMakeFiles/cmTC_3b430.dir/CMakeCCompilerABI.c.o -o cmTC_3b430  -latomic -lm && cd ."]
+        ignore line: [Android (7714059  based on r416183c1) clang version 12.0.8 (https://android.googlesource.com/toolchain/llvm-project c935d99d7cf2016289302412d708641d52d2f7ee)]
+        ignore line: [Target: x86_64-none-linux-android24]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin]
+        ignore line: [Found candidate GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/i686-linux-android\\4.9.x]
+        ignore line: [Found candidate GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/x86_64-linux-android\\4.9.x]
+        ignore line: [Selected GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/x86_64-linux-android/4.9.x]
+        ignore line: [Candidate multilib: .]
+        ignore line: [@m64]
+        ignore line: [Selected multilib: .]
+        ignore line: [@m64]
+        link line: [ "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin\\\\ld" --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -pie -z noexecstack --warn-shared-textrel -z now -z relro --hash-style=gnu --enable-new-dtags --eh-frame-hdr -m elf_x86_64 -dynamic-linker /system/bin/linker64 -o cmTC_3b430 "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtbegin_dynamic.o" "-LC:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\x86_64" "-LC:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin/../lib/gcc/x86_64-linux-android/4.9.x" -LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24 -LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android -LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --fatal-warnings --no-undefined --gc-sections CMakeFiles/cmTC_3b430.dir/CMakeCCompilerABI.c.o -latomic -lm "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a" -l:libunwind.a -ldl -lc "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a" -l:libunwind.a -ldl "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtend_android.o"]
+          arg [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin\\\\ld] ==> ignore
+          arg [--sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-znoexecstack] ==> ignore
+          arg [--warn-shared-textrel] ==> ignore
+          arg [-znow] ==> ignore
+          arg [-zrelro] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--enable-new-dtags] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/system/bin/linker64] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_3b430] ==> ignore
+          arg [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtbegin_dynamic.o] ==> obj [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtbegin_dynamic.o]
+          arg [-LC:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\x86_64] ==> dir [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\x86_64]
+          arg [-LC:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin/../lib/gcc/x86_64-linux-android/4.9.x] ==> dir [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin/../lib/gcc/x86_64-linux-android/4.9.x]
+          arg [-LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24] ==> dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24]
+          arg [-LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android] ==> dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android]
+          arg [-LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib] ==> dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib]
+          arg [--build-id=sha1] ==> ignore
+          arg [--no-rosegment] ==> ignore
+          arg [--fatal-warnings] ==> ignore
+          arg [--no-undefined] ==> ignore
+          arg [--gc-sections] ==> ignore
+          arg [CMakeFiles/cmTC_3b430.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-latomic] ==> lib [atomic]
+          arg [-lm] ==> lib [m]
+          arg [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a] ==> lib [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a]
+          arg [-l:libunwind.a] ==> lib [-l:libunwind.a]
+          arg [-ldl] ==> lib [dl]
+          arg [-lc] ==> lib [c]
+          arg [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a] ==> lib [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a]
+          arg [-l:libunwind.a] ==> lib [-l:libunwind.a]
+          arg [-ldl] ==> lib [dl]
+          arg [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtend_android.o] ==> obj [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtend_android.o]
+        linker tool for 'C': C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/bin/ld
+        remove lib [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a]
+        remove lib [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a]
+        collapse obj [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtbegin_dynamic.o] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24/crtbegin_dynamic.o]
+        collapse obj [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtend_android.o] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24/crtend_android.o]
+        collapse library dir [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\x86_64] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/lib64/clang/12.0.8/lib/linux/x86_64]
+        collapse library dir [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin/../lib/gcc/x86_64-linux-android/4.9.x] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/lib/gcc/x86_64-linux-android/4.9.x]
+        collapse library dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24]
+        collapse library dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android]
+        collapse library dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib]
+        implicit libs: [atomic;m;-l:libunwind.a;dl;c;-l:libunwind.a;dl]
+        implicit objs: [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24/crtbegin_dynamic.o;C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24/crtend_android.o]
+        implicit dirs: [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/lib64/clang/12.0.8/lib/linux/x86_64;C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/lib/gcc/x86_64-linux-android/4.9.x;C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24;C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android;C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:1 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/bin/ld" "-v"
+      LLD 12.0.8 (/buildbot/src/android/llvm-r416183/out/llvm-project/lld c935d99d7cf2016289302412d708641d52d2f7ee) (compatible with GNU linkers)
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:1 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-nodvw8"
+      binary: "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-nodvw8"
+    cmakeVariables:
+      ANDROID_ABI: "x86_64"
+      ANDROID_ARM_MODE: "thumb"
+      ANDROID_ARM_NEON: "FALSE"
+      ANDROID_PLATFORM: "android-24"
+      ANDROID_TOOLCHAIN: "clang"
+      CMAKE_ANDROID_STL_TYPE: "c++_static"
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS-NOTFOUND"
+      CMAKE_CXX_COMPILER_EXTERNAL_TOOLCHAIN: ""
+      CMAKE_CXX_COMPILER_TARGET: "x86_64-none-linux-android24"
+      CMAKE_CXX_FLAGS: "-DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -fexceptions -frtti -stdlib=libc++"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_C_COMPILER_EXTERNAL_TOOLCHAIN: ""
+      CMAKE_C_COMPILER_TARGET: "x86_64-none-linux-android24"
+      CMAKE_EXE_LINKER_FLAGS: "-Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--fatal-warnings -Qunused-arguments -Wl,--no-undefined  -Wl,--gc-sections"
+      CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
+      CMAKE_SYSROOT: "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-nodvw8'
+        
+        Run Build Command(s): C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\cmake\\3.31.0\\bin\\ninja.exe -v cmTC_1caf2
+        [1/2] C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=x86_64-none-linux-android24 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -fexceptions -frtti -stdlib=libc++  -O2 -g -DNDEBUG -fPIE   -v -MD -MT CMakeFiles/cmTC_1caf2.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles\\cmTC_1caf2.dir\\CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_1caf2.dir/CMakeCXXCompilerABI.cpp.o -c C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp
+        Android (7714059, based on r416183c1) clang version 12.0.8 (https://android.googlesource.com/toolchain/llvm-project c935d99d7cf2016289302412d708641d52d2f7ee)
+        Target: x86_64-none-linux-android24
+        Thread model: posix
+        InstalledDir: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin
+        Found candidate GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/i686-linux-android\\4.9.x
+        Found candidate GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/x86_64-linux-android\\4.9.x
+        Selected GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/x86_64-linux-android/4.9.x
+        Candidate multilib: .;@m64
+        Selected multilib: .;@m64
+         (in-process)
+         "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin\\\\clang++.exe" -cc1 -triple x86_64-none-linux-android24 -emit-obj --mrelax-relocations -mnoexecstack -disable-free -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=none -fno-rounding-math -mconstructor-aliases -munwind-tables -target-cpu x86-64 -target-feature +sse4.2 -target-feature +popcnt -target-feature +cx16 -tune-cpu generic -fno-split-dwarf-inlining -debug-info-kind=limited -dwarf-version=4 -debugger-tuning=gdb -v -ffunction-sections -fdata-sections -resource-dir "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8" -dependency-file "CMakeFiles\\\\cmTC_1caf2.dir\\\\CMakeCXXCompilerABI.cpp.o.d" -MT CMakeFiles/cmTC_1caf2.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -D ANDROID -D _FORTIFY_SOURCE=2 -D NDEBUG -isysroot C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -internal-isystem C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1 -internal-isystem C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/local/include -internal-isystem "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\include" -internal-externc-isystem C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/x86_64-linux-android -internal-externc-isystem C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/include -internal-externc-isystem C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include -O2 -Wformat -fdeprecated-macro -fdebug-compilation-dir "C:\\\\Users\\\\jamboo\\\\Desktop\\\\android_yolov8_ncnn\\\\ncnn-android-yolov8-main\\\\FacePlate Shield\\\\app\\\\.cxx\\\\Debug\\\\1mo6p265\\\\x86_64\\\\CMakeFiles\\\\CMakeScratch\\\\TryCompile-nodvw8" -ferror-limit 19 -stack-protector 2 -fgnuc-version=4.2.1 -fcxx-exceptions -fexceptions -vectorize-loops -vectorize-slp -o CMakeFiles/cmTC_1caf2.dir/CMakeCXXCompilerABI.cpp.o -x c++ C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp
+        clang -cc1 version 12.0.8 based upon LLVM 12.0.8git default target x86_64-w64-windows-gnu
+        ignoring nonexistent directory "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1
+         C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/local/include
+         C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\lib64\\clang\\12.0.8\\include
+         C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/x86_64-linux-android
+         C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include
+        End of search list.
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=x86_64-none-linux-android24 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -fexceptions -frtti -stdlib=libc++  -O2 -g -DNDEBUG -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--fatal-warnings -Qunused-arguments -Wl,--no-undefined  -Wl,--gc-sections -v CMakeFiles/cmTC_1caf2.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_1caf2  -static-libstdc++ -latomic -lm && cd ."
+        Android (7714059, based on r416183c1) clang version 12.0.8 (https://android.googlesource.com/toolchain/llvm-project c935d99d7cf2016289302412d708641d52d2f7ee)
+        Target: x86_64-none-linux-android24
+        Thread model: posix
+        InstalledDir: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin
+        Found candidate GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/i686-linux-android\\4.9.x
+        Found candidate GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/x86_64-linux-android\\4.9.x
+        Selected GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/x86_64-linux-android/4.9.x
+        Candidate multilib: .;@m64
+        Selected multilib: .;@m64
+         "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin\\\\ld" --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -pie -z noexecstack --warn-shared-textrel -z now -z relro --hash-style=gnu --enable-new-dtags --eh-frame-hdr -m elf_x86_64 -dynamic-linker /system/bin/linker64 -o cmTC_1caf2 "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtbegin_dynamic.o" "-LC:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\x86_64" "-LC:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin/../lib/gcc/x86_64-linux-android/4.9.x" -LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24 -LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android -LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --fatal-warnings --no-undefined --gc-sections CMakeFiles/cmTC_1caf2.dir/CMakeCXXCompilerABI.cpp.o -latomic -lm -Bstatic -lc++ -Bdynamic -lm "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a" -l:libunwind.a -ldl -lc "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a" -l:libunwind.a -ldl "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtend_android.o"
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:1 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1]
+          add: [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/local/include]
+          add: [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/lib64/clang/12.0.8/include]
+          add: [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/x86_64-linux-android]
+          add: [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include]
+        end of search list found
+        collapse include dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1]
+        collapse include dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/local/include] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/local/include]
+        collapse include dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/lib64/clang/12.0.8/include] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/lib64/clang/12.0.8/include]
+        collapse include dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/x86_64-linux-android] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/x86_64-linux-android]
+        collapse include dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include]
+        implicit include dirs: [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1;C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/local/include;C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/lib64/clang/12.0.8/include;C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/x86_64-linux-android;C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:1 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        ignore line: [Change Dir: 'C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-nodvw8']
+        ignore line: []
+        ignore line: [Run Build Command(s): C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\cmake\\3.31.0\\bin\\ninja.exe -v cmTC_1caf2]
+        ignore line: [[1/2] C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=x86_64-none-linux-android24 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -fexceptions -frtti -stdlib=libc++  -O2 -g -DNDEBUG -fPIE   -v -MD -MT CMakeFiles/cmTC_1caf2.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles\\cmTC_1caf2.dir\\CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_1caf2.dir/CMakeCXXCompilerABI.cpp.o -c C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Android (7714059  based on r416183c1) clang version 12.0.8 (https://android.googlesource.com/toolchain/llvm-project c935d99d7cf2016289302412d708641d52d2f7ee)]
+        ignore line: [Target: x86_64-none-linux-android24]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin]
+        ignore line: [Found candidate GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/i686-linux-android\\4.9.x]
+        ignore line: [Found candidate GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/x86_64-linux-android\\4.9.x]
+        ignore line: [Selected GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/x86_64-linux-android/4.9.x]
+        ignore line: [Candidate multilib: .]
+        ignore line: [@m64]
+        ignore line: [Selected multilib: .]
+        ignore line: [@m64]
+        ignore line: [ (in-process)]
+        ignore line: [ "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin\\\\clang++.exe" -cc1 -triple x86_64-none-linux-android24 -emit-obj --mrelax-relocations -mnoexecstack -disable-free -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -pic-is-pie -mframe-pointer=none -fno-rounding-math -mconstructor-aliases -munwind-tables -target-cpu x86-64 -target-feature +sse4.2 -target-feature +popcnt -target-feature +cx16 -tune-cpu generic -fno-split-dwarf-inlining -debug-info-kind=limited -dwarf-version=4 -debugger-tuning=gdb -v -ffunction-sections -fdata-sections -resource-dir "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8" -dependency-file "CMakeFiles\\\\cmTC_1caf2.dir\\\\CMakeCXXCompilerABI.cpp.o.d" -MT CMakeFiles/cmTC_1caf2.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -D ANDROID -D _FORTIFY_SOURCE=2 -D NDEBUG -isysroot C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -internal-isystem C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1 -internal-isystem C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/local/include -internal-isystem "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\include" -internal-externc-isystem C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/x86_64-linux-android -internal-externc-isystem C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/include -internal-externc-isystem C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include -O2 -Wformat -fdeprecated-macro -fdebug-compilation-dir "C:\\\\Users\\\\jamboo\\\\Desktop\\\\android_yolov8_ncnn\\\\ncnn-android-yolov8-main\\\\FacePlate Shield\\\\app\\\\.cxx\\\\Debug\\\\1mo6p265\\\\x86_64\\\\CMakeFiles\\\\CMakeScratch\\\\TryCompile-nodvw8" -ferror-limit 19 -stack-protector 2 -fgnuc-version=4.2.1 -fcxx-exceptions -fexceptions -vectorize-loops -vectorize-slp -o CMakeFiles/cmTC_1caf2.dir/CMakeCXXCompilerABI.cpp.o -x c++ C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [clang -cc1 version 12.0.8 based upon LLVM 12.0.8git default target x86_64-w64-windows-gnu]
+        ignore line: [ignoring nonexistent directory "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/c++/v1]
+        ignore line: [ C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/local/include]
+        ignore line: [ C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\lib64\\clang\\12.0.8\\include]
+        ignore line: [ C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include/x86_64-linux-android]
+        ignore line: [ C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/include]
+        ignore line: [End of search list.]
+        ignore line: [[2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=x86_64-none-linux-android24 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -fexceptions -frtti -stdlib=libc++  -O2 -g -DNDEBUG -Wl --build-id=sha1 -Wl --no-rosegment -Wl --fatal-warnings -Qunused-arguments -Wl --no-undefined  -Wl --gc-sections -v CMakeFiles/cmTC_1caf2.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_1caf2  -static-libstdc++ -latomic -lm && cd ."]
+        ignore line: [Android (7714059  based on r416183c1) clang version 12.0.8 (https://android.googlesource.com/toolchain/llvm-project c935d99d7cf2016289302412d708641d52d2f7ee)]
+        ignore line: [Target: x86_64-none-linux-android24]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin]
+        ignore line: [Found candidate GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/i686-linux-android\\4.9.x]
+        ignore line: [Found candidate GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/x86_64-linux-android\\4.9.x]
+        ignore line: [Selected GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/x86_64-linux-android/4.9.x]
+        ignore line: [Candidate multilib: .]
+        ignore line: [@m64]
+        ignore line: [Selected multilib: .]
+        ignore line: [@m64]
+        link line: [ "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin\\\\ld" --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -pie -z noexecstack --warn-shared-textrel -z now -z relro --hash-style=gnu --enable-new-dtags --eh-frame-hdr -m elf_x86_64 -dynamic-linker /system/bin/linker64 -o cmTC_1caf2 "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtbegin_dynamic.o" "-LC:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\x86_64" "-LC:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin/../lib/gcc/x86_64-linux-android/4.9.x" -LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24 -LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android -LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --fatal-warnings --no-undefined --gc-sections CMakeFiles/cmTC_1caf2.dir/CMakeCXXCompilerABI.cpp.o -latomic -lm -Bstatic -lc++ -Bdynamic -lm "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a" -l:libunwind.a -ldl -lc "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a" -l:libunwind.a -ldl "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtend_android.o"]
+          arg [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin\\\\ld] ==> ignore
+          arg [--sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-znoexecstack] ==> ignore
+          arg [--warn-shared-textrel] ==> ignore
+          arg [-znow] ==> ignore
+          arg [-zrelro] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--enable-new-dtags] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/system/bin/linker64] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_1caf2] ==> ignore
+          arg [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtbegin_dynamic.o] ==> obj [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtbegin_dynamic.o]
+          arg [-LC:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\x86_64] ==> dir [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\x86_64]
+          arg [-LC:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin/../lib/gcc/x86_64-linux-android/4.9.x] ==> dir [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin/../lib/gcc/x86_64-linux-android/4.9.x]
+          arg [-LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24] ==> dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24]
+          arg [-LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android] ==> dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android]
+          arg [-LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib] ==> dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib]
+          arg [--build-id=sha1] ==> ignore
+          arg [--no-rosegment] ==> ignore
+          arg [--fatal-warnings] ==> ignore
+          arg [--no-undefined] ==> ignore
+          arg [--gc-sections] ==> ignore
+          arg [CMakeFiles/cmTC_1caf2.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-latomic] ==> lib [atomic]
+          arg [-lm] ==> lib [m]
+          arg [-Bstatic] ==> search static
+          arg [-lc++] ==> lib [c++]
+          arg [-Bdynamic] ==> search dynamic
+          arg [-lm] ==> lib [m]
+          arg [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a] ==> lib [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a]
+          arg [-l:libunwind.a] ==> lib [-l:libunwind.a]
+          arg [-ldl] ==> lib [dl]
+          arg [-lc] ==> lib [c]
+          arg [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a] ==> lib [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a]
+          arg [-l:libunwind.a] ==> lib [-l:libunwind.a]
+          arg [-ldl] ==> lib [dl]
+          arg [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtend_android.o] ==> obj [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtend_android.o]
+        linker tool for 'CXX': C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/bin/ld
+        remove lib [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a]
+        remove lib [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a]
+        collapse obj [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtbegin_dynamic.o] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24/crtbegin_dynamic.o]
+        collapse obj [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtend_android.o] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24/crtend_android.o]
+        collapse library dir [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\x86_64] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/lib64/clang/12.0.8/lib/linux/x86_64]
+        collapse library dir [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin/../lib/gcc/x86_64-linux-android/4.9.x] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/lib/gcc/x86_64-linux-android/4.9.x]
+        collapse library dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24]
+        collapse library dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android]
+        collapse library dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib]
+        implicit libs: [atomic;m;c++;m;-l:libunwind.a;dl;c;-l:libunwind.a;dl]
+        implicit objs: [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24/crtbegin_dynamic.o;C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24/crtend_android.o]
+        implicit dirs: [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/lib64/clang/12.0.8/lib/linux/x86_64;C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/lib/gcc/x86_64-linux-android/4.9.x;C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24;C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android;C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:1 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/bin/ld" "-v"
+      LLD 12.0.8 (/buildbot/src/android/llvm-r416183/out/llvm-project/lld c935d99d7cf2016289302412d708641d52d2f7ee) (compatible with GNU linkers)
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/FindOpenMP.cmake:252 (try_compile)"
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/FindOpenMP.cmake:522 (_OPENMP_GET_FLAGS)"
+      - "ncnn-20250916-android-vulkan/x86_64/lib/cmake/ncnn/ncnnConfig.cmake:10 (find_package)"
+      - "CMakeLists.txt:16 (find_package)"
+    description: "Detecting C OpenMP compiler info"
+    directories:
+      source: "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-9yw4az"
+      binary: "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-9yw4az"
+    cmakeVariables:
+      ANDROID_ABI: "x86_64"
+      ANDROID_ARM_MODE: "thumb"
+      ANDROID_ARM_NEON: "FALSE"
+      ANDROID_PLATFORM: "android-24"
+      ANDROID_TOOLCHAIN: "clang"
+      CMAKE_ANDROID_STL_TYPE: "c++_static"
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS-NOTFOUND"
+      CMAKE_CXX_COMPILER_EXTERNAL_TOOLCHAIN: ""
+      CMAKE_CXX_COMPILER_TARGET: "x86_64-none-linux-android24"
+      CMAKE_C_COMPILER_EXTERNAL_TOOLCHAIN: ""
+      CMAKE_C_COMPILER_TARGET: "x86_64-none-linux-android24"
+      CMAKE_C_FLAGS: "-DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions"
+      CMAKE_C_FLAGS_DEBUG: "-g  -fno-limit-debug-info"
+      CMAKE_EXE_LINKER_FLAGS: "-Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--fatal-warnings -Qunused-arguments -Wl,--no-undefined  -Wl,--gc-sections"
+      CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
+      CMAKE_SYSROOT: "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot"
+    buildResult:
+      variable: "OpenMP_COMPILE_RESULT_C_fopenmplibomp"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-9yw4az'
+        
+        Run Build Command(s): C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\cmake\\3.31.0\\bin\\ninja.exe -v cmTC_6cd67
+        [1/2] C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=x86_64-none-linux-android24 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions -fopenmp=libomp -O2 -g -DNDEBUG -fPIE -MD -MT CMakeFiles/cmTC_6cd67.dir/OpenMPTryFlag.c.o -MF CMakeFiles\\cmTC_6cd67.dir\\OpenMPTryFlag.c.o.d -o CMakeFiles/cmTC_6cd67.dir/OpenMPTryFlag.c.o -c "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-9yw4az/OpenMPTryFlag.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=x86_64-none-linux-android24 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions -fopenmp=libomp -O2 -g -DNDEBUG -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--fatal-warnings -Qunused-arguments -Wl,--no-undefined  -Wl,--gc-sections     -v CMakeFiles/cmTC_6cd67.dir/OpenMPTryFlag.c.o -o cmTC_6cd67  -latomic -lm && cd ."
+        Android (7714059, based on r416183c1) clang version 12.0.8 (https://android.googlesource.com/toolchain/llvm-project c935d99d7cf2016289302412d708641d52d2f7ee)
+        Target: x86_64-none-linux-android24
+        Thread model: posix
+        InstalledDir: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin
+        Found candidate GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/i686-linux-android\\4.9.x
+        Found candidate GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/x86_64-linux-android\\4.9.x
+        Selected GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/x86_64-linux-android/4.9.x
+        Candidate multilib: .;@m64
+        Selected multilib: .;@m64
+         "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin\\\\ld" --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -pie -z noexecstack --warn-shared-textrel -z now -z relro --hash-style=gnu --enable-new-dtags --eh-frame-hdr -m elf_x86_64 -dynamic-linker /system/bin/linker64 -o cmTC_6cd67 "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtbegin_dynamic.o" "-LC:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\x86_64" "-LC:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin/../lib/gcc/x86_64-linux-android/4.9.x" -LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24 -LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android -LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --fatal-warnings --no-undefined --gc-sections CMakeFiles/cmTC_6cd67.dir/OpenMPTryFlag.c.o -latomic -lm -lomp "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a" -l:libunwind.a -ldl -lc "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a" -l:libunwind.a -ldl "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtend_android.o"
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/FindOpenMP.cmake:296 (message)"
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/FindOpenMP.cmake:522 (_OPENMP_GET_FLAGS)"
+      - "ncnn-20250916-android-vulkan/x86_64/lib/cmake/ncnn/ncnnConfig.cmake:10 (find_package)"
+      - "CMakeLists.txt:16 (find_package)"
+    message: |
+      Parsed C OpenMP implicit link information from above output:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: 'C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-9yw4az']
+        ignore line: []
+        ignore line: [Run Build Command(s): C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\cmake\\3.31.0\\bin\\ninja.exe -v cmTC_6cd67]
+        ignore line: [[1/2] C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=x86_64-none-linux-android24 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions -fopenmp=libomp -O2 -g -DNDEBUG -fPIE -MD -MT CMakeFiles/cmTC_6cd67.dir/OpenMPTryFlag.c.o -MF CMakeFiles\\cmTC_6cd67.dir\\OpenMPTryFlag.c.o.d -o CMakeFiles/cmTC_6cd67.dir/OpenMPTryFlag.c.o -c "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-9yw4az/OpenMPTryFlag.c"]
+        ignore line: [[2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=x86_64-none-linux-android24 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions -fopenmp=libomp -O2 -g -DNDEBUG -Wl --build-id=sha1 -Wl --no-rosegment -Wl --fatal-warnings -Qunused-arguments -Wl --no-undefined  -Wl --gc-sections     -v CMakeFiles/cmTC_6cd67.dir/OpenMPTryFlag.c.o -o cmTC_6cd67  -latomic -lm && cd ."]
+        ignore line: [Android (7714059  based on r416183c1) clang version 12.0.8 (https://android.googlesource.com/toolchain/llvm-project c935d99d7cf2016289302412d708641d52d2f7ee)]
+        ignore line: [Target: x86_64-none-linux-android24]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin]
+        ignore line: [Found candidate GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/i686-linux-android\\4.9.x]
+        ignore line: [Found candidate GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/x86_64-linux-android\\4.9.x]
+        ignore line: [Selected GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/x86_64-linux-android/4.9.x]
+        ignore line: [Candidate multilib: .]
+        ignore line: [@m64]
+        ignore line: [Selected multilib: .]
+        ignore line: [@m64]
+        link line: [ "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin\\\\ld" --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -pie -z noexecstack --warn-shared-textrel -z now -z relro --hash-style=gnu --enable-new-dtags --eh-frame-hdr -m elf_x86_64 -dynamic-linker /system/bin/linker64 -o cmTC_6cd67 "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtbegin_dynamic.o" "-LC:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\x86_64" "-LC:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin/../lib/gcc/x86_64-linux-android/4.9.x" -LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24 -LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android -LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --fatal-warnings --no-undefined --gc-sections CMakeFiles/cmTC_6cd67.dir/OpenMPTryFlag.c.o -latomic -lm -lomp "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a" -l:libunwind.a -ldl -lc "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a" -l:libunwind.a -ldl "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtend_android.o"]
+          arg [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin\\\\ld] ==> ignore
+          arg [--sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-znoexecstack] ==> ignore
+          arg [--warn-shared-textrel] ==> ignore
+          arg [-znow] ==> ignore
+          arg [-zrelro] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--enable-new-dtags] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/system/bin/linker64] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_6cd67] ==> ignore
+          arg [-LC:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\x86_64] ==> dir [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\x86_64]
+          arg [-LC:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin/../lib/gcc/x86_64-linux-android/4.9.x] ==> dir [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin/../lib/gcc/x86_64-linux-android/4.9.x]
+          arg [-LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24] ==> dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24]
+          arg [-LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android] ==> dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android]
+          arg [-LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib] ==> dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib]
+          arg [--build-id=sha1] ==> ignore
+          arg [--no-rosegment] ==> ignore
+          arg [--fatal-warnings] ==> ignore
+          arg [--no-undefined] ==> ignore
+          arg [--gc-sections] ==> ignore
+          arg [CMakeFiles/cmTC_6cd67.dir/OpenMPTryFlag.c.o] ==> ignore
+          arg [-latomic] ==> lib [atomic]
+          arg [-lm] ==> lib [m]
+          arg [-lomp] ==> lib [omp]
+          arg [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a] ==> lib [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a]
+          arg [-l:libunwind.a] ==> lib [-l:libunwind.a]
+          arg [-ldl] ==> lib [dl]
+          arg [-lc] ==> lib [c]
+          arg [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a] ==> lib [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a]
+          arg [-l:libunwind.a] ==> lib [-l:libunwind.a]
+          arg [-ldl] ==> lib [dl]
+        remove lib [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a]
+        remove lib [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a]
+        collapse library dir [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\x86_64] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/lib64/clang/12.0.8/lib/linux/x86_64]
+        collapse library dir [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin/../lib/gcc/x86_64-linux-android/4.9.x] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/lib/gcc/x86_64-linux-android/4.9.x]
+        collapse library dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24]
+        collapse library dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android]
+        collapse library dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib]
+        implicit libs: [atomic;m;omp;-l:libunwind.a;dl;c;-l:libunwind.a;dl]
+        implicit objs: []
+        implicit dirs: [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/lib64/clang/12.0.8/lib/linux/x86_64;C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/lib/gcc/x86_64-linux-android/4.9.x;C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24;C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android;C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/FindOpenMP.cmake:252 (try_compile)"
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/FindOpenMP.cmake:522 (_OPENMP_GET_FLAGS)"
+      - "ncnn-20250916-android-vulkan/x86_64/lib/cmake/ncnn/ncnnConfig.cmake:10 (find_package)"
+      - "CMakeLists.txt:16 (find_package)"
+    description: "Detecting CXX OpenMP compiler info"
+    directories:
+      source: "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-rje66a"
+      binary: "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-rje66a"
+    cmakeVariables:
+      ANDROID_ABI: "x86_64"
+      ANDROID_ARM_MODE: "thumb"
+      ANDROID_ARM_NEON: "FALSE"
+      ANDROID_PLATFORM: "android-24"
+      ANDROID_TOOLCHAIN: "clang"
+      CMAKE_ANDROID_STL_TYPE: "c++_static"
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS-NOTFOUND"
+      CMAKE_CXX_COMPILER_EXTERNAL_TOOLCHAIN: ""
+      CMAKE_CXX_COMPILER_TARGET: "x86_64-none-linux-android24"
+      CMAKE_CXX_FLAGS: "-DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions -frtti -stdlib=libc++"
+      CMAKE_CXX_FLAGS_DEBUG: "-g  -fno-limit-debug-info"
+      CMAKE_C_COMPILER_EXTERNAL_TOOLCHAIN: ""
+      CMAKE_C_COMPILER_TARGET: "x86_64-none-linux-android24"
+      CMAKE_EXE_LINKER_FLAGS: "-Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--fatal-warnings -Qunused-arguments -Wl,--no-undefined  -Wl,--gc-sections"
+      CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
+      CMAKE_SYSROOT: "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot"
+    buildResult:
+      variable: "OpenMP_COMPILE_RESULT_CXX_fopenmplibomp"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-rje66a'
+        
+        Run Build Command(s): C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\cmake\\3.31.0\\bin\\ninja.exe -v cmTC_1b707
+        [1/2] C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=x86_64-none-linux-android24 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions -frtti -stdlib=libc++ -fopenmp=libomp -O2 -g -DNDEBUG -std=gnu++11 -fPIE -MD -MT CMakeFiles/cmTC_1b707.dir/OpenMPTryFlag.cpp.o -MF CMakeFiles\\cmTC_1b707.dir\\OpenMPTryFlag.cpp.o.d -o CMakeFiles/cmTC_1b707.dir/OpenMPTryFlag.cpp.o -c "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-rje66a/OpenMPTryFlag.cpp"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=x86_64-none-linux-android24 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions -frtti -stdlib=libc++ -fopenmp=libomp -O2 -g -DNDEBUG -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--fatal-warnings -Qunused-arguments -Wl,--no-undefined  -Wl,--gc-sections     -v CMakeFiles/cmTC_1b707.dir/OpenMPTryFlag.cpp.o -o cmTC_1b707  -static-libstdc++ -latomic -lm && cd ."
+        Android (7714059, based on r416183c1) clang version 12.0.8 (https://android.googlesource.com/toolchain/llvm-project c935d99d7cf2016289302412d708641d52d2f7ee)
+        Target: x86_64-none-linux-android24
+        Thread model: posix
+        InstalledDir: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin
+        Found candidate GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/i686-linux-android\\4.9.x
+        Found candidate GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/x86_64-linux-android\\4.9.x
+        Selected GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/x86_64-linux-android/4.9.x
+        Candidate multilib: .;@m64
+        Selected multilib: .;@m64
+         "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin\\\\ld" --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -pie -z noexecstack --warn-shared-textrel -z now -z relro --hash-style=gnu --enable-new-dtags --eh-frame-hdr -m elf_x86_64 -dynamic-linker /system/bin/linker64 -o cmTC_1b707 "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtbegin_dynamic.o" "-LC:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\x86_64" "-LC:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin/../lib/gcc/x86_64-linux-android/4.9.x" -LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24 -LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android -LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --fatal-warnings --no-undefined --gc-sections CMakeFiles/cmTC_1b707.dir/OpenMPTryFlag.cpp.o -latomic -lm -Bstatic -lc++ -Bdynamic -lm -lomp "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a" -l:libunwind.a -ldl -lc "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a" -l:libunwind.a -ldl "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtend_android.o"
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/FindOpenMP.cmake:296 (message)"
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/FindOpenMP.cmake:522 (_OPENMP_GET_FLAGS)"
+      - "ncnn-20250916-android-vulkan/x86_64/lib/cmake/ncnn/ncnnConfig.cmake:10 (find_package)"
+      - "CMakeLists.txt:16 (find_package)"
+    message: |
+      Parsed CXX OpenMP implicit link information from above output:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: 'C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-rje66a']
+        ignore line: []
+        ignore line: [Run Build Command(s): C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\cmake\\3.31.0\\bin\\ninja.exe -v cmTC_1b707]
+        ignore line: [[1/2] C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=x86_64-none-linux-android24 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions -frtti -stdlib=libc++ -fopenmp=libomp -O2 -g -DNDEBUG -std=gnu++11 -fPIE -MD -MT CMakeFiles/cmTC_1b707.dir/OpenMPTryFlag.cpp.o -MF CMakeFiles\\cmTC_1b707.dir\\OpenMPTryFlag.cpp.o.d -o CMakeFiles/cmTC_1b707.dir/OpenMPTryFlag.cpp.o -c "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-rje66a/OpenMPTryFlag.cpp"]
+        ignore line: [[2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=x86_64-none-linux-android24 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions -frtti -stdlib=libc++ -fopenmp=libomp -O2 -g -DNDEBUG -Wl --build-id=sha1 -Wl --no-rosegment -Wl --fatal-warnings -Qunused-arguments -Wl --no-undefined  -Wl --gc-sections     -v CMakeFiles/cmTC_1b707.dir/OpenMPTryFlag.cpp.o -o cmTC_1b707  -static-libstdc++ -latomic -lm && cd ."]
+        ignore line: [Android (7714059  based on r416183c1) clang version 12.0.8 (https://android.googlesource.com/toolchain/llvm-project c935d99d7cf2016289302412d708641d52d2f7ee)]
+        ignore line: [Target: x86_64-none-linux-android24]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin]
+        ignore line: [Found candidate GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/i686-linux-android\\4.9.x]
+        ignore line: [Found candidate GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/x86_64-linux-android\\4.9.x]
+        ignore line: [Selected GCC installation: C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin/../lib/gcc/x86_64-linux-android/4.9.x]
+        ignore line: [Candidate multilib: .]
+        ignore line: [@m64]
+        ignore line: [Selected multilib: .]
+        ignore line: [@m64]
+        link line: [ "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin\\\\ld" --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -pie -z noexecstack --warn-shared-textrel -z now -z relro --hash-style=gnu --enable-new-dtags --eh-frame-hdr -m elf_x86_64 -dynamic-linker /system/bin/linker64 -o cmTC_1b707 "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtbegin_dynamic.o" "-LC:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\x86_64" "-LC:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin/../lib/gcc/x86_64-linux-android/4.9.x" -LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24 -LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android -LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib --build-id=sha1 --no-rosegment --fatal-warnings --no-undefined --gc-sections CMakeFiles/cmTC_1b707.dir/OpenMPTryFlag.cpp.o -latomic -lm -Bstatic -lc++ -Bdynamic -lm -lomp "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a" -l:libunwind.a -ldl -lc "C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a" -l:libunwind.a -ldl "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24\\\\crtend_android.o"]
+          arg [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin\\\\ld] ==> ignore
+          arg [--sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-znoexecstack] ==> ignore
+          arg [--warn-shared-textrel] ==> ignore
+          arg [-znow] ==> ignore
+          arg [-zrelro] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--enable-new-dtags] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/system/bin/linker64] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_1b707] ==> ignore
+          arg [-LC:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\x86_64] ==> dir [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\x86_64]
+          arg [-LC:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin/../lib/gcc/x86_64-linux-android/4.9.x] ==> dir [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin/../lib/gcc/x86_64-linux-android/4.9.x]
+          arg [-LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24] ==> dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24]
+          arg [-LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android] ==> dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android]
+          arg [-LC:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib] ==> dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib]
+          arg [--build-id=sha1] ==> ignore
+          arg [--no-rosegment] ==> ignore
+          arg [--fatal-warnings] ==> ignore
+          arg [--no-undefined] ==> ignore
+          arg [--gc-sections] ==> ignore
+          arg [CMakeFiles/cmTC_1b707.dir/OpenMPTryFlag.cpp.o] ==> ignore
+          arg [-latomic] ==> lib [atomic]
+          arg [-lm] ==> lib [m]
+          arg [-Bstatic] ==> search static
+          arg [-lc++] ==> lib [c++]
+          arg [-Bdynamic] ==> search dynamic
+          arg [-lm] ==> lib [m]
+          arg [-lomp] ==> lib [omp]
+          arg [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a] ==> lib [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a]
+          arg [-l:libunwind.a] ==> lib [-l:libunwind.a]
+          arg [-ldl] ==> lib [dl]
+          arg [-lc] ==> lib [c]
+          arg [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a] ==> lib [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a]
+          arg [-l:libunwind.a] ==> lib [-l:libunwind.a]
+          arg [-ldl] ==> lib [dl]
+        remove lib [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a]
+        remove lib [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\libclang_rt.builtins-x86_64-android.a]
+        collapse library dir [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\lib64\\\\clang\\\\12.0.8\\\\lib\\\\linux\\\\x86_64] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/lib64/clang/12.0.8/lib/linux/x86_64]
+        collapse library dir [C:\\\\Users\\\\jamboo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\ndk\\\\23.1.7779620\\\\toolchains\\\\llvm\\\\prebuilt\\\\windows-x86_64\\\\bin/../lib/gcc/x86_64-linux-android/4.9.x] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/lib/gcc/x86_64-linux-android/4.9.x]
+        collapse library dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24]
+        collapse library dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android]
+        collapse library dir [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib] ==> [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib]
+        implicit libs: [atomic;m;c++;m;omp;-l:libunwind.a;dl;c;-l:libunwind.a;dl]
+        implicit objs: []
+        implicit dirs: [C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/lib64/clang/12.0.8/lib/linux/x86_64;C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/lib/gcc/x86_64-linux-android/4.9.x;C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android/24;C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib/x86_64-linux-android;C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot/usr/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/FindOpenMP.cmake:456 (try_compile)"
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/FindOpenMP.cmake:596 (_OPENMP_GET_SPEC_DATE)"
+      - "ncnn-20250916-android-vulkan/x86_64/lib/cmake/ncnn/ncnnConfig.cmake:10 (find_package)"
+      - "CMakeLists.txt:16 (find_package)"
+    description: "Detecting C OpenMP version"
+    directories:
+      source: "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-qk0lux"
+      binary: "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-qk0lux"
+    cmakeVariables:
+      ANDROID_ABI: "x86_64"
+      ANDROID_ARM_MODE: "thumb"
+      ANDROID_ARM_NEON: "FALSE"
+      ANDROID_PLATFORM: "android-24"
+      ANDROID_TOOLCHAIN: "clang"
+      CMAKE_ANDROID_STL_TYPE: "c++_static"
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS-NOTFOUND"
+      CMAKE_CXX_COMPILER_EXTERNAL_TOOLCHAIN: ""
+      CMAKE_CXX_COMPILER_TARGET: "x86_64-none-linux-android24"
+      CMAKE_C_COMPILER_EXTERNAL_TOOLCHAIN: ""
+      CMAKE_C_COMPILER_TARGET: "x86_64-none-linux-android24"
+      CMAKE_C_FLAGS: "-DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions"
+      CMAKE_C_FLAGS_DEBUG: "-g  -fno-limit-debug-info"
+      CMAKE_EXE_LINKER_FLAGS: "-Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--fatal-warnings -Qunused-arguments -Wl,--no-undefined  -Wl,--gc-sections"
+      CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
+      CMAKE_SYSROOT: "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot"
+    buildResult:
+      variable: "OpenMP_SPECTEST_C_"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-qk0lux'
+        
+        Run Build Command(s): C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\cmake\\3.31.0\\bin\\ninja.exe -v cmTC_0bfa2
+        [1/2] C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=x86_64-none-linux-android24 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions -fopenmp=libomp -O2 -g -DNDEBUG -fPIE -MD -MT CMakeFiles/cmTC_0bfa2.dir/OpenMPCheckVersion.c.o -MF CMakeFiles\\cmTC_0bfa2.dir\\OpenMPCheckVersion.c.o.d -o CMakeFiles/cmTC_0bfa2.dir/OpenMPCheckVersion.c.o -c "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-qk0lux/OpenMPCheckVersion.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=x86_64-none-linux-android24 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions -fopenmp=libomp -O2 -g -DNDEBUG -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--fatal-warnings -Qunused-arguments -Wl,--no-undefined  -Wl,--gc-sections CMakeFiles/cmTC_0bfa2.dir/OpenMPCheckVersion.c.o -o cmTC_0bfa2  -latomic -lm && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/FindOpenMP.cmake:456 (try_compile)"
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/FindOpenMP.cmake:596 (_OPENMP_GET_SPEC_DATE)"
+      - "ncnn-20250916-android-vulkan/x86_64/lib/cmake/ncnn/ncnnConfig.cmake:10 (find_package)"
+      - "CMakeLists.txt:16 (find_package)"
+    description: "Detecting CXX OpenMP version"
+    directories:
+      source: "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-znbyv3"
+      binary: "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-znbyv3"
+    cmakeVariables:
+      ANDROID_ABI: "x86_64"
+      ANDROID_ARM_MODE: "thumb"
+      ANDROID_ARM_NEON: "FALSE"
+      ANDROID_PLATFORM: "android-24"
+      ANDROID_TOOLCHAIN: "clang"
+      CMAKE_ANDROID_STL_TYPE: "c++_static"
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS-NOTFOUND"
+      CMAKE_CXX_COMPILER_EXTERNAL_TOOLCHAIN: ""
+      CMAKE_CXX_COMPILER_TARGET: "x86_64-none-linux-android24"
+      CMAKE_CXX_FLAGS: "-DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions -frtti -stdlib=libc++"
+      CMAKE_CXX_FLAGS_DEBUG: "-g  -fno-limit-debug-info"
+      CMAKE_C_COMPILER_EXTERNAL_TOOLCHAIN: ""
+      CMAKE_C_COMPILER_TARGET: "x86_64-none-linux-android24"
+      CMAKE_EXE_LINKER_FLAGS: "-Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--fatal-warnings -Qunused-arguments -Wl,--no-undefined  -Wl,--gc-sections"
+      CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
+      CMAKE_SYSROOT: "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot"
+    buildResult:
+      variable: "OpenMP_SPECTEST_CXX_"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-znbyv3'
+        
+        Run Build Command(s): C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\cmake\\3.31.0\\bin\\ninja.exe -v cmTC_dfe56
+        [1/2] C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=x86_64-none-linux-android24 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions -frtti -stdlib=libc++ -fopenmp=libomp -O2 -g -DNDEBUG -std=gnu++11 -fPIE -MD -MT CMakeFiles/cmTC_dfe56.dir/OpenMPCheckVersion.cpp.o -MF CMakeFiles\\cmTC_dfe56.dir\\OpenMPCheckVersion.cpp.o.d -o CMakeFiles/cmTC_dfe56.dir/OpenMPCheckVersion.cpp.o -c "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-znbyv3/OpenMPCheckVersion.cpp"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=x86_64-none-linux-android24 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions -frtti -stdlib=libc++ -fopenmp=libomp -O2 -g -DNDEBUG -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--fatal-warnings -Qunused-arguments -Wl,--no-undefined  -Wl,--gc-sections CMakeFiles/cmTC_dfe56.dir/OpenMPCheckVersion.cpp.o -o cmTC_dfe56  -static-libstdc++ -latomic -lm && cd ."
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/CheckCSourceCompiles.cmake:58 (cmake_check_source_compiles)"
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/FindThreads.cmake:97 (CHECK_C_SOURCE_COMPILES)"
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "ncnn-20250916-android-vulkan/x86_64/lib/cmake/ncnn/ncnnConfig.cmake:16 (find_package)"
+      - "CMakeLists.txt:16 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-8ykad3"
+      binary: "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-8ykad3"
+    cmakeVariables:
+      ANDROID_ABI: "x86_64"
+      ANDROID_ARM_MODE: "thumb"
+      ANDROID_ARM_NEON: "FALSE"
+      ANDROID_PLATFORM: "android-24"
+      ANDROID_TOOLCHAIN: "clang"
+      CMAKE_ANDROID_STL_TYPE: "c++_static"
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS-NOTFOUND"
+      CMAKE_CXX_COMPILER_EXTERNAL_TOOLCHAIN: ""
+      CMAKE_CXX_COMPILER_TARGET: "x86_64-none-linux-android24"
+      CMAKE_C_COMPILER_EXTERNAL_TOOLCHAIN: ""
+      CMAKE_C_COMPILER_TARGET: "x86_64-none-linux-android24"
+      CMAKE_C_FLAGS: "-DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions"
+      CMAKE_C_FLAGS_DEBUG: "-g  -fno-limit-debug-info"
+      CMAKE_EXE_LINKER_FLAGS: "-Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--fatal-warnings -Qunused-arguments -Wl,--no-undefined  -Wl,--gc-sections"
+      CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
+      CMAKE_SYSROOT: "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-8ykad3'
+        
+        Run Build Command(s): C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\cmake\\3.31.0\\bin\\ninja.exe -v cmTC_ec98b
+        [1/2] C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=x86_64-none-linux-android24 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -DCMAKE_HAVE_LIBC_PTHREAD  -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions  -O2 -g -DNDEBUG -fPIE -MD -MT CMakeFiles/cmTC_ec98b.dir/src.c.o -MF CMakeFiles\\cmTC_ec98b.dir\\src.c.o.d -o CMakeFiles/cmTC_ec98b.dir/src.c.o -c "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-8ykad3/src.c"
+        C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-8ykad3/src.c:13:3: warning: implicit declaration of function 'pthread_cancel' is invalid in C99 [-Wimplicit-function-declaration]
+          pthread_cancel(thread);
+          ^
+        1 warning generated.
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=x86_64-none-linux-android24 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions  -O2 -g -DNDEBUG -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--fatal-warnings -Qunused-arguments -Wl,--no-undefined  -Wl,--gc-sections CMakeFiles/cmTC_ec98b.dir/src.c.o -o cmTC_ec98b  -latomic -lm && cd ."
+        FAILED: cmTC_ec98b 
+        C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=x86_64-none-linux-android24 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions  -O2 -g -DNDEBUG -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--fatal-warnings -Qunused-arguments -Wl,--no-undefined  -Wl,--gc-sections CMakeFiles/cmTC_ec98b.dir/src.c.o -o cmTC_ec98b  -latomic -lm && cd ."
+        ld: error: undefined symbol: pthread_cancel
+        >>> referenced by src.c:13 (C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-8ykad3\\src.c:13)
+        >>>               CMakeFiles/cmTC_ec98b.dir/src.c.o:(main)
+        clang: error: linker command failed with exit code 1 (use -v to see invocation)
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/FindThreads.cmake:136 (try_compile)"
+      - "C:/Users/jamboo/AppData/Local/Android/Sdk/cmake/3.31.0/share/cmake-3.31/Modules/FindThreads.cmake:169 (_threads_check_flag_pthread)"
+      - "ncnn-20250916-android-vulkan/x86_64/lib/cmake/ncnn/ncnnConfig.cmake:16 (find_package)"
+      - "CMakeLists.txt:16 (find_package)"
+    checks:
+      - "Check if compiler accepts -pthread"
+    directories:
+      source: "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-gy69gz"
+      binary: "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-gy69gz"
+    cmakeVariables:
+      ANDROID_ABI: "x86_64"
+      ANDROID_ARM_MODE: "thumb"
+      ANDROID_ARM_NEON: "FALSE"
+      ANDROID_PLATFORM: "android-24"
+      ANDROID_TOOLCHAIN: "clang"
+      CMAKE_ANDROID_STL_TYPE: "c++_static"
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS-NOTFOUND"
+      CMAKE_CXX_COMPILER_EXTERNAL_TOOLCHAIN: ""
+      CMAKE_CXX_COMPILER_TARGET: "x86_64-none-linux-android24"
+      CMAKE_C_COMPILER_EXTERNAL_TOOLCHAIN: ""
+      CMAKE_C_COMPILER_TARGET: "x86_64-none-linux-android24"
+      CMAKE_C_FLAGS: "-DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions"
+      CMAKE_C_FLAGS_DEBUG: "-g  -fno-limit-debug-info"
+      CMAKE_EXE_LINKER_FLAGS: "-Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--fatal-warnings -Qunused-arguments -Wl,--no-undefined  -Wl,--gc-sections"
+      CMAKE_POSITION_INDEPENDENT_CODE: "TRUE"
+      CMAKE_SYSROOT: "C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot"
+    buildResult:
+      variable: "THREADS_HAVE_PTHREAD_ARG"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-gy69gz'
+        
+        Run Build Command(s): C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\cmake\\3.31.0\\bin\\ninja.exe -v cmTC_9716c
+        [1/2] C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=x86_64-none-linux-android24 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot   -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions  -O2 -g -DNDEBUG -fPIE -MD -MT CMakeFiles/cmTC_9716c.dir/CheckForPthreads.c.o -MF CMakeFiles\\cmTC_9716c.dir\\CheckForPthreads.c.o.d -o CMakeFiles/cmTC_9716c.dir/CheckForPthreads.c.o -c "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/Debug/1mo6p265/x86_64/CMakeFiles/CMakeScratch/TryCompile-gy69gz/CheckForPthreads.c"
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\Users\\jamboo\\AppData\\Local\\Android\\Sdk\\ndk\\23.1.7779620\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe --target=x86_64-none-linux-android24 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security -fexceptions  -O2 -g -DNDEBUG -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--fatal-warnings -Qunused-arguments -Wl,--no-undefined  -Wl,--gc-sections CMakeFiles/cmTC_9716c.dir/CheckForPthreads.c.o -o cmTC_9716c  -pthread   -latomic -lm && cd ."
+        
+      exitCode: 0
+...

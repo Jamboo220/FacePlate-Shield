@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\build\\intermediates\\res\\merged\\release\\layout_spinner_item_centered.xml.flat",
+        "source": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\src\\main\\res\\layout\\spinner_item_centered.xml"
+    },
+    {
+        "merged": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\build\\intermediates\\res\\merged\\release\\drawable_seekbar_thumb.xml.flat",
+        "source": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\src\\main\\res\\drawable\\seekbar_thumb.xml"
+    },
+    {
+        "merged": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\build\\intermediates\\res\\merged\\release\\layout_main.xml.flat",
+        "source": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\src\\main\\res\\layout\\main.xml"
+    },
+    {
+        "merged": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\build\\intermediates\\res\\merged\\release\\drawable_dialog_background.xml.flat",
+        "source": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\src\\main\\res\\drawable\\dialog_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\build\\intermediates\\res\\merged\\release\\drawable_seekbar_thumb_red.xml.flat",
+        "source": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\src\\main\\res\\drawable\\seekbar_thumb_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\build\\intermediates\\res\\merged\\release\\mipmap_ic_launcher.jpg.flat",
+        "source": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\src\\main\\res\\mipmap\\ic_launcher.jpg"
+    },
+    {
+        "merged": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\build\\intermediates\\res\\merged\\release\\drawable_button_rounded.xml.flat",
+        "source": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\src\\main\\res\\drawable\\button_rounded.xml"
+    },
+    {
+        "merged": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\build\\intermediates\\res\\merged\\release\\drawable_spinner_custom_background.xml.flat",
+        "source": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\src\\main\\res\\drawable\\spinner_custom_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\build\\intermediates\\res\\merged\\release\\drawable_card_background.xml.flat",
+        "source": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\src\\main\\res\\drawable\\card_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\build\\intermediates\\res\\merged\\release\\drawable_seekbar_progress_red.xml.flat",
+        "source": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\src\\main\\res\\drawable\\seekbar_progress_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\build\\intermediates\\res\\merged\\release\\drawable_background_frame.xml.flat",
+        "source": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\src\\main\\res\\drawable\\background_frame.xml"
+    },
+    {
+        "merged": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\build\\intermediates\\res\\merged\\release\\layout_dialog_settings.xml.flat",
+        "source": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\src\\main\\res\\layout\\dialog_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\build\\intermediates\\res\\merged\\release\\drawable_seekbar_progress.xml.flat",
+        "source": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\src\\main\\res\\drawable\\seekbar_progress.xml"
+    },
+    {
+        "merged": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\build\\intermediates\\res\\merged\\release\\drawable_ic_settings.xml.flat",
+        "source": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\src\\main\\res\\drawable\\ic_settings.xml"
+    }
+]

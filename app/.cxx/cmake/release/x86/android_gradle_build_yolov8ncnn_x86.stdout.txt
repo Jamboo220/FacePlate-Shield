@@ -1,0 +1,2 @@
+ninja: Entering directory `C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\ncnn2024-android-yolov8\app\.cxx\cmake\release\x86'
+ninja: no work to do.

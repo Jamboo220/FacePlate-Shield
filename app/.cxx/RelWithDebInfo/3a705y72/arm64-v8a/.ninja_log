@@ -1,0 +1,22 @@
+# ninja log v5
+11	1414	781859183	CMakeFiles/yolov8ncnn.dir/yolov8ncnn.cpp.o	5bf72839212000dd
+0	1429	781859183	CMakeFiles/yolov8ncnn.dir/ndkcamera.cpp.o	15d63c50f76c32c3
+6	1708	781859183	CMakeFiles/yolov8ncnn.dir/yolo.cpp.o	18a6f229cdaa295b
+1708	2195	781859184	C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/ncnn2024-android-yolov8/app/build/intermediates/cxx/RelWithDebInfo/3a705y72/obj/arm64-v8a/libyolov8ncnn.so	75f9eab0787809a
+9	815	781947753	CMakeFiles/yolov8ncnn.dir/yolov8ncnn.cpp.o	5bf72839212000dd
+3	836	781947753	CMakeFiles/yolov8ncnn.dir/ndkcamera.cpp.o	15d63c50f76c32c3
+836	1048	781947753	C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/ncnn2024-android-yolov8/app/build/intermediates/cxx/RelWithDebInfo/3a705y72/obj/arm64-v8a/libyolov8ncnn.so	75f9eab0787809a
+3	1103	782807753	CMakeFiles/yolov8ncnn.dir/yolov8ncnn.cpp.o	5bf72839212000dd
+19	1116	782807753	CMakeFiles/yolov8ncnn.dir/ndkcamera.cpp.o	15d63c50f76c32c3
+24	1294	782807753	CMakeFiles/yolov8ncnn.dir/yolo.cpp.o	18a6f229cdaa295b
+1295	1721	782807754	C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/ncnn2024-android-yolov8/app/build/intermediates/cxx/RelWithDebInfo/3a705y72/obj/arm64-v8a/libyolov8ncnn.so	75f9eab0787809a
+2	803	782810311	CMakeFiles/yolov8ncnn.dir/yolov8ncnn.cpp.o	5bf72839212000dd
+8	839	782810311	CMakeFiles/yolov8ncnn.dir/ndkcamera.cpp.o	15d63c50f76c32c3
+839	1037	782810311	C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/ncnn2024-android-yolov8/app/build/intermediates/cxx/RelWithDebInfo/3a705y72/obj/arm64-v8a/libyolov8ncnn.so	75f9eab0787809a
+5	930	782913566	CMakeFiles/yolov8ncnn.dir/yolov8ncnn.cpp.o	5bf72839212000dd
+13	956	782913566	CMakeFiles/yolov8ncnn.dir/ndkcamera.cpp.o	15d63c50f76c32c3
+956	1175	782913566	C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/ncnn2024-android-yolov8/app/build/intermediates/cxx/RelWithDebInfo/3a705y72/obj/arm64-v8a/libyolov8ncnn.so	75f9eab0787809a
+2	1168	782914598	CMakeFiles/yolov8ncnn.dir/yolo.cpp.o	18a6f229cdaa295b
+1168	1600	782914598	C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/ncnn2024-android-yolov8/app/build/intermediates/cxx/RelWithDebInfo/3a705y72/obj/arm64-v8a/libyolov8ncnn.so	75f9eab0787809a
+5	995	782914707	CMakeFiles/yolov8ncnn.dir/yolo.cpp.o	18a6f229cdaa295b
+995	1177	782914707	C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/ncnn2024-android-yolov8/app/build/intermediates/cxx/RelWithDebInfo/3a705y72/obj/arm64-v8a/libyolov8ncnn.so	75f9eab0787809a

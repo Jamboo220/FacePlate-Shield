@@ -1,0 +1,67 @@
+ninja: Entering directory `C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\.cxx\Debug\5k1j2e2z\x86_64'
+[1/1] Linking CXX shared library "C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\build\intermediates\cxx\Debug\5k1j2e2z\obj\x86_64\libyolov8ncnn.so"
+FAILED: C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/build/intermediates/cxx/Debug/5k1j2e2z/obj/x86_64/libyolov8ncnn.so 
+cmd.exe /C "cd . && C:\Users\jamboo\AppData\Local\Android\Sdk\ndk\23.1.7779620\toolchains\llvm\prebuilt\windows-x86_64\bin\clang++.exe --target=x86_64-none-linux-android24 --gcc-toolchain=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64 --sysroot=C:/Users/jamboo/AppData/Local/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/windows-x86_64/sysroot -fPIC -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -fno-limit-debug-info  -static-libstdc++ -Wl,--build-id=sha1 -Wl,--no-rosegment -Wl,--fatal-warnings -Wl,--no-undefined -Qunused-arguments -shared -Wl,-soname,libyolov8ncnn.so -o "C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\build\intermediates\cxx\Debug\5k1j2e2z\obj\x86_64\libyolov8ncnn.so" CMakeFiles/yolov8ncnn.dir/yolov8ncnn.cpp.o CMakeFiles/yolov8ncnn.dir/yolo.cpp.o CMakeFiles/yolov8ncnn.dir/ndkcamera.cpp.o  "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/ncnn-20250916-android-vulkan/x86_64/lib/libncnn.a" "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/opencv-4.5.1-android-sdk/sdk/native/staticlibs/x86_64/libopencv_core.a" "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/opencv-4.5.1-android-sdk/sdk/native/staticlibs/x86_64/libopencv_imgproc.a" -lcamera2ndk -lmediandk -fopenmp -static-openmp "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/ncnn-20250916-android-vulkan/x86_64/lib/libSPIRV.a" "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/ncnn-20250916-android-vulkan/x86_64/lib/libglslang.a" -landroid -ljnigraphics "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/opencv-4.5.1-android-sdk/sdk/native/staticlibs/x86_64/libopencv_core.a" "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/opencv-4.5.1-android-sdk/sdk/native/3rdparty/libs/x86_64/libtbb.a" -lc -lz "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/opencv-4.5.1-android-sdk/sdk/native/3rdparty/libs/x86_64/libcpufeatures.a" "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/opencv-4.5.1-android-sdk/sdk/native/3rdparty/libs/x86_64/libittnotify.a" -ldl -llog -lm "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/opencv-4.5.1-android-sdk/sdk/native/3rdparty/libs/x86_64/libippiw.a" "C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/opencv-4.5.1-android-sdk/sdk/native/3rdparty/libs/x86_64/libippicv.a" -latomic -lm && cd ."
+ld: error: undefined symbol: std::__ndk1::__libcpp_verbose_abort(char const*, ...)
+>>> referenced by allocator.cpp
+>>>               allocator.cpp.o:(std::__throw_bad_array_new_length[abi:nn190000]()) in archive C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/ncnn-20250916-android-vulkan/x86_64/lib/libncnn.a
+>>> referenced by allocator.cpp
+>>>               allocator.cpp.o:(std::__ndk1::__throw_length_error[abi:nn190000](char const*)) in archive C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/ncnn-20250916-android-vulkan/x86_64/lib/libncnn.a
+>>> referenced by net.cpp
+>>>               net.cpp.o:(std::__ndk1::__throw_out_of_range[abi:nn190000](char const*)) in archive C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/ncnn-20250916-android-vulkan/x86_64/lib/libncnn.a
+>>> referenced 1 more times
+
+ld: error: undefined symbol: VTT for std::__ndk1::basic_stringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char> >
+>>> referenced by Initialize.cpp
+>>>               Initialize.cpp.o:(glslang::TBuiltIns::initialize(int, EProfile, glslang::SpvVersion const&)) in archive C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/ncnn-20250916-android-vulkan/x86_64/lib/libglslang.a
+>>> referenced by Initialize.cpp
+>>>               Initialize.cpp.o:(glslang::TBuiltIns::initialize(int, EProfile, glslang::SpvVersion const&)) in archive C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/ncnn-20250916-android-vulkan/x86_64/lib/libglslang.a
+
+ld: error: undefined symbol: VTT for std::__ndk1::basic_ostringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char> >
+>>> referenced by SpirvIntrinsics.cpp
+>>>               SpirvIntrinsics.cpp.o:(std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char> > std::to_string<bool>(bool const&)) in archive C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/ncnn-20250916-android-vulkan/x86_64/lib/libglslang.a
+>>> referenced by Pp.cpp
+>>>               Pp.cpp.o:(glslang::TPpContext::CPPinclude(glslang::TPpToken*)) in archive C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/ncnn-20250916-android-vulkan/x86_64/lib/libglslang.a
+>>> referenced by Pp.cpp
+>>>               Pp.cpp.o:(glslang::TPpContext::CPPinclude(glslang::TPpToken*)) in archive C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/ncnn-20250916-android-vulkan/x86_64/lib/libglslang.a
+>>> referenced 3 more times
+
+ld: error: undefined symbol: VTT for std::__ndk1::basic_istringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char> >
+>>> referenced by PpContext.cpp
+>>>               PpContext.cpp.o:(glslang::TPpContext::TPpContext(glslang::TParseContextBase&, std::__ndk1::basic_string<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char> > const&, glslang::TShader::Includer&)) in archive C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/ncnn-20250916-android-vulkan/x86_64/lib/libglslang.a
+>>> referenced by PpContext.cpp
+>>>               PpContext.cpp.o:(glslang::TPpContext::~TPpContext()) in archive C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/ncnn-20250916-android-vulkan/x86_64/lib/libglslang.a
+
+ld: error: undefined symbol: VTT for std::__ndk1::basic_ofstream<char, std::__ndk1::char_traits<char> >
+>>> referenced by GlslangToSpv.cpp
+>>>               GlslangToSpv.cpp.o:(glslang::OutputSpvBin(std::__ndk1::vector<unsigned int, std::__ndk1::allocator<unsigned int> > const&, char const*)) in archive C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/ncnn-20250916-android-vulkan/x86_64/lib/libglslang.a
+>>> referenced by GlslangToSpv.cpp
+>>>               GlslangToSpv.cpp.o:(glslang::OutputSpvHex(std::__ndk1::vector<unsigned int, std::__ndk1::allocator<unsigned int> > const&, char const*, char const*)) in archive C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/ncnn-20250916-android-vulkan/x86_64/lib/libglslang.a
+>>> referenced by GlslangToSpv.cpp
+>>>               GlslangToSpv.cpp.o:(glslang::OutputSpvHex(std::__ndk1::vector<unsigned int, std::__ndk1::allocator<unsigned int> > const&, char const*, char const*)) in archive C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/ncnn-20250916-android-vulkan/x86_64/lib/libglslang.a
+
+ld: error: undefined symbol: std::__ndk1::basic_filebuf<char, std::__ndk1::char_traits<char> >::basic_filebuf()
+>>> referenced by GlslangToSpv.cpp
+>>>               GlslangToSpv.cpp.o:(glslang::OutputSpvBin(std::__ndk1::vector<unsigned int, std::__ndk1::allocator<unsigned int> > const&, char const*)) in archive C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/ncnn-20250916-android-vulkan/x86_64/lib/libglslang.a
+>>> referenced by GlslangToSpv.cpp
+>>>               GlslangToSpv.cpp.o:(glslang::OutputSpvHex(std::__ndk1::vector<unsigned int, std::__ndk1::allocator<unsigned int> > const&, char const*, char const*)) in archive C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/ncnn-20250916-android-vulkan/x86_64/lib/libglslang.a
+
+ld: error: undefined symbol: std::__ndk1::basic_ofstream<char, std::__ndk1::char_traits<char> >::open(char const*, unsigned int)
+>>> referenced by GlslangToSpv.cpp
+>>>               GlslangToSpv.cpp.o:(glslang::OutputSpvBin(std::__ndk1::vector<unsigned int, std::__ndk1::allocator<unsigned int> > const&, char const*)) in archive C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/ncnn-20250916-android-vulkan/x86_64/lib/libglslang.a
+>>> referenced by GlslangToSpv.cpp
+>>>               GlslangToSpv.cpp.o:(glslang::OutputSpvHex(std::__ndk1::vector<unsigned int, std::__ndk1::allocator<unsigned int> > const&, char const*, char const*)) in archive C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/ncnn-20250916-android-vulkan/x86_64/lib/libglslang.a
+
+ld: error: undefined symbol: std::__ndk1::basic_filebuf<char, std::__ndk1::char_traits<char> >::close()
+>>> referenced by GlslangToSpv.cpp
+>>>               GlslangToSpv.cpp.o:(glslang::OutputSpvBin(std::__ndk1::vector<unsigned int, std::__ndk1::allocator<unsigned int> > const&, char const*)) in archive C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/ncnn-20250916-android-vulkan/x86_64/lib/libglslang.a
+>>> referenced by GlslangToSpv.cpp
+>>>               GlslangToSpv.cpp.o:(glslang::OutputSpvHex(std::__ndk1::vector<unsigned int, std::__ndk1::allocator<unsigned int> > const&, char const*, char const*)) in archive C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/ncnn-20250916-android-vulkan/x86_64/lib/libglslang.a
+
+ld: error: undefined symbol: std::__ndk1::basic_filebuf<char, std::__ndk1::char_traits<char> >::~basic_filebuf()
+>>> referenced by GlslangToSpv.cpp
+>>>               GlslangToSpv.cpp.o:(glslang::OutputSpvBin(std::__ndk1::vector<unsigned int, std::__ndk1::allocator<unsigned int> > const&, char const*)) in archive C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/ncnn-20250916-android-vulkan/x86_64/lib/libglslang.a
+>>> referenced by GlslangToSpv.cpp
+>>>               GlslangToSpv.cpp.o:(glslang::OutputSpvHex(std::__ndk1::vector<unsigned int, std::__ndk1::allocator<unsigned int> > const&, char const*, char const*)) in archive C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/src/main/jni/ncnn-20250916-android-vulkan/x86_64/lib/libglslang.a
+clang++: error: linker command failed with exit code 1 (use -v to see invocation)
+ninja: build stopped: subcommand failed.

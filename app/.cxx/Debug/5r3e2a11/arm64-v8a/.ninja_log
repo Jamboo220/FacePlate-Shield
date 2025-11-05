@@ -1,0 +1,4 @@
+# ninja log v5
+12	800	783659423	CMakeFiles/yolov8ncnn.dir/ndkcamera.cpp.o	ab411a6abbb3c0dd
+1	802	783659423	CMakeFiles/yolov8ncnn.dir/yolov8ncnn.cpp.o	ce0b030f554d4e17
+7	902	783659423	CMakeFiles/yolov8ncnn.dir/yolo.cpp.o	5ebbcdcf8b8a7cca

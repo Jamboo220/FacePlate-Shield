@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.tencent.yolov8ncnn.app-merged_res-23:/layout_spinner_item_centered.xml.flat",
+        "source": "com.tencent.yolov8ncnn.app-main-24:/layout/spinner_item_centered.xml"
+    },
+    {
+        "merged": "com.tencent.yolov8ncnn.app-merged_res-23:/drawable_spinner_custom_background.xml.flat",
+        "source": "com.tencent.yolov8ncnn.app-main-24:/drawable/spinner_custom_background.xml"
+    },
+    {
+        "merged": "com.tencent.yolov8ncnn.app-merged_res-23:/layout_main.xml.flat",
+        "source": "com.tencent.yolov8ncnn.app-main-24:/layout/main.xml"
+    },
+    {
+        "merged": "com.tencent.yolov8ncnn.app-merged_res-23:/drawable_background_frame.xml.flat",
+        "source": "com.tencent.yolov8ncnn.app-main-24:/drawable/background_frame.xml"
+    },
+    {
+        "merged": "com.tencent.yolov8ncnn.app-merged_res-23:/drawable_button_rounded.xml.flat",
+        "source": "com.tencent.yolov8ncnn.app-main-24:/drawable/button_rounded.xml"
+    },
+    {
+        "merged": "com.tencent.yolov8ncnn.app-merged_res-23:/mipmap_ic_launcher.jpg.flat",
+        "source": "com.tencent.yolov8ncnn.app-main-24:/mipmap/ic_launcher.jpg"
+    },
+    {
+        "merged": "com.tencent.yolov8ncnn.app-merged_res-23:/drawable_card_background.xml.flat",
+        "source": "com.tencent.yolov8ncnn.app-main-24:/drawable/card_background.xml"
+    }
+]

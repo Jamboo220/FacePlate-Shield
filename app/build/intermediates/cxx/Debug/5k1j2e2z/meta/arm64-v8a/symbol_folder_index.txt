@@ -1,0 +1,1 @@
+C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\build\intermediates\cxx\Debug\5k1j2e2z\obj\arm64-v8a

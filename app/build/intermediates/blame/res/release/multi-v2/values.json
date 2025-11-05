@@ -1,0 +1,58 @@
+{
+    "logs": [
+        {
+            "outputFile": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\build\\intermediates\\incremental\\mergeReleaseResources\\merged.dir\\values\\values.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\src\\main\\res\\values\\colors.xml",
+                    "from": {
+                        "startLines": "-1,-1,-1,-1,-1,-1,-1,-1,-1,-1",
+                        "startColumns": "-1,-1,-1,-1,-1,-1,-1,-1,-1,-1",
+                        "startOffsets": "-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"
+                    },
+                    "to": {
+                        "startLines": "9,10,11,12,13,14,15,16,17,18",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "254,295,335,375,414,455,497,544,582,636",
+                        "endColumns": "40,39,39,38,40,41,46,37,53,39",
+                        "endOffsets": "290,330,370,409,450,492,539,577,631,671"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "-1,-1,-1,-1,-1,19,18",
+                        "startColumns": "-1,-1,-1,-1,-1,4,4",
+                        "startOffsets": "-1,-1,-1,-1,-1,529,475",
+                        "endColumns": "-1,-1,-1,-1,-1,54,53",
+                        "endOffsets": "-1,-1,-1,-1,-1,579,524"
+                    },
+                    "to": {
+                        "startLines": "2,6,19,20,21,22,23",
+                        "startColumns": "4,4,4,4,4,4,4",
+                        "startOffsets": "55,164,676,730,778,835,890",
+                        "endLines": "5,8,19,20,21,22,23",
+                        "endColumns": "19,19,53,47,56,54,53",
+                        "endOffsets": "159,249,725,773,830,885,939"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\jamboo\\Desktop\\android_yolov8_ncnn\\ncnn-android-yolov8-main\\ncnn2024-android-yolov8\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "-1",
+                        "startColumns": "-1",
+                        "startOffsets": "-1"
+                    },
+                    "to": {
+                        "startLines": "24",
+                        "startColumns": "4",
+                        "startOffsets": "944",
+                        "endLines": "26",
+                        "endColumns": "12",
+                        "endOffsets": "1037"
+                    }
+                }
+            ]
+        }
+    ]
+}

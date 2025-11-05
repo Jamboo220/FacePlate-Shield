@@ -1,0 +1,19 @@
+<lint-module
+    format="1"
+    dir="C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app"
+    name=":app"
+    type="APP"
+    maven="FacePlate Shield:app:"
+    gradle="7.3.1"
+    buildFolder="build"
+    bootClassPath="C:\Users\jamboo\AppData\Local\Android\Sdk\platforms\android-32\android.jar;C:\Users\jamboo\AppData\Local\Android\Sdk\build-tools\32.0.0\core-lambda-stubs.jar"
+    javaSourceLevel="1.8"
+    compileTarget="android-32"
+    neverShrinking="true">
+  <lintOptions
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="release"/>
+</lint-module>

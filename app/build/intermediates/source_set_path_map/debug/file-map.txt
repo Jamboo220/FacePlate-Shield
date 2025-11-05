@@ -1,0 +1,26 @@
+com.tencent.yolov8ncnn.app-jetified-activity-1.5.0-0 C:\Users\jamboo\.gradle\caches\transforms-3\0052d87843b063953dea9154f7a553ee\transformed\jetified-activity-1.5.0\res
+com.tencent.yolov8ncnn.app-jetified-appcompat-resources-1.5.0-1 C:\Users\jamboo\.gradle\caches\transforms-3\2ffed8636eab5a82ecf2bdf0bddd6ffd\transformed\jetified-appcompat-resources-1.5.0\res
+com.tencent.yolov8ncnn.app-lifecycle-runtime-2.5.0-2 C:\Users\jamboo\.gradle\caches\transforms-3\43c442f513696262e4325b74b31f6c16\transformed\lifecycle-runtime-2.5.0\res
+com.tencent.yolov8ncnn.app-media-1.0.0-3 C:\Users\jamboo\.gradle\caches\transforms-3\5d933244390ed56e3f2f6c41b017230f\transformed\media-1.0.0\res
+com.tencent.yolov8ncnn.app-coordinatorlayout-1.0.0-4 C:\Users\jamboo\.gradle\caches\transforms-3\83b31cff9fb24effa2e7cb50be47b45e\transformed\coordinatorlayout-1.0.0\res
+com.tencent.yolov8ncnn.app-jetified-emoji2-1.2.0-5 C:\Users\jamboo\.gradle\caches\transforms-3\8ed4a2b5686b5f314172c662c55915c3\transformed\jetified-emoji2-1.2.0\res
+com.tencent.yolov8ncnn.app-jetified-lifecycle-process-2.4.1-6 C:\Users\jamboo\.gradle\caches\transforms-3\9304013733b446177d238c201938c673\transformed\jetified-lifecycle-process-2.4.1\res
+com.tencent.yolov8ncnn.app-jetified-lifecycle-viewmodel-savedstate-2.5.0-7 C:\Users\jamboo\.gradle\caches\transforms-3\9cec73126000d743e82694f342d521f0\transformed\jetified-lifecycle-viewmodel-savedstate-2.5.0\res
+com.tencent.yolov8ncnn.app-appcompat-1.5.0-8 C:\Users\jamboo\.gradle\caches\transforms-3\ae4ae44c79d458328132e6024670b496\transformed\appcompat-1.5.0\res
+com.tencent.yolov8ncnn.app-lifecycle-viewmodel-2.5.0-9 C:\Users\jamboo\.gradle\caches\transforms-3\afc7181ad09295bb4fbf10359b3f0afe\transformed\lifecycle-viewmodel-2.5.0\res
+com.tencent.yolov8ncnn.app-jetified-savedstate-1.2.0-10 C:\Users\jamboo\.gradle\caches\transforms-3\c356159c1cdc81d73496098b05219d6c\transformed\jetified-savedstate-1.2.0\res
+com.tencent.yolov8ncnn.app-jetified-annotation-experimental-1.1.0-11 C:\Users\jamboo\.gradle\caches\transforms-3\c48c5f6da57466418c738cf0e9854f65\transformed\jetified-annotation-experimental-1.1.0\res
+com.tencent.yolov8ncnn.app-fragment-1.3.6-12 C:\Users\jamboo\.gradle\caches\transforms-3\c689bae723b2175cdc3c0b4ea4e59c54\transformed\fragment-1.3.6\res
+com.tencent.yolov8ncnn.app-jetified-startup-runtime-1.1.1-13 C:\Users\jamboo\.gradle\caches\transforms-3\cc4d56ae60d584a1c1e3c32a95263a7e\transformed\jetified-startup-runtime-1.1.1\res
+com.tencent.yolov8ncnn.app-lifecycle-livedata-core-2.5.0-14 C:\Users\jamboo\.gradle\caches\transforms-3\cdaaec9e48f999883b0e53d0658a5116\transformed\lifecycle-livedata-core-2.5.0\res
+com.tencent.yolov8ncnn.app-jetified-emoji2-views-helper-1.2.0-15 C:\Users\jamboo\.gradle\caches\transforms-3\ce7c435544d252764144651be5310ab4\transformed\jetified-emoji2-views-helper-1.2.0\res
+com.tencent.yolov8ncnn.app-core-1.8.0-16 C:\Users\jamboo\.gradle\caches\transforms-3\d63c99952dd814cb712dbec7fd24562c\transformed\core-1.8.0\res
+com.tencent.yolov8ncnn.app-jetified-core-ktx-1.8.0-17 C:\Users\jamboo\.gradle\caches\transforms-3\f7160f69f630de37d4b6029d0cad14ce\transformed\jetified-core-ktx-1.8.0\res
+com.tencent.yolov8ncnn.app-pngs-18 C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\build\generated\res\pngs\debug
+com.tencent.yolov8ncnn.app-resValues-19 C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\build\generated\res\resValues\debug
+com.tencent.yolov8ncnn.app-rs-20 C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\build\generated\res\rs\debug
+com.tencent.yolov8ncnn.app-packageDebugResources-21 C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.tencent.yolov8ncnn.app-packageDebugResources-22 C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.tencent.yolov8ncnn.app-merged_res-23 C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\build\intermediates\merged_res\debug
+com.tencent.yolov8ncnn.app-debug-24 C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\debug\res
+com.tencent.yolov8ncnn.app-main-25 C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\res

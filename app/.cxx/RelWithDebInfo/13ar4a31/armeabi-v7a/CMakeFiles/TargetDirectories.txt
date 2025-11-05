@@ -1,0 +1,3 @@
+C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/RelWithDebInfo/13ar4a31/armeabi-v7a/CMakeFiles/yolov8ncnn.dir
+C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/RelWithDebInfo/13ar4a31/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/.cxx/RelWithDebInfo/13ar4a31/armeabi-v7a/CMakeFiles/rebuild_cache.dir

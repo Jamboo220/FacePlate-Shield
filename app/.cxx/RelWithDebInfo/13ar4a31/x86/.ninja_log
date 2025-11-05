@@ -1,0 +1,5 @@
+# ninja log v5
+0	743	782978371	CMakeFiles/yolov8ncnn.dir/ndkcamera.cpp.o	745d1188b7940217
+11	776	782978371	CMakeFiles/yolov8ncnn.dir/yolov8ncnn.cpp.o	25aa0a9beedce477
+5	1008	782978371	CMakeFiles/yolov8ncnn.dir/yolo.cpp.o	42da0e0cda24ed5c
+1008	1606	782978372	C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/build/intermediates/cxx/RelWithDebInfo/13ar4a31/obj/x86/libyolov8ncnn.so	a2f6a693a038171b

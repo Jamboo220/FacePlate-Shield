@@ -1,0 +1,4 @@
+# ninja log v5
+0	1608	783657909	CMakeFiles/yolov8ncnn.dir/yolov8ncnn.cpp.o	57919985f933c05e
+14	1676	783657909	CMakeFiles/yolov8ncnn.dir/yolo.cpp.o	622d19d7ce8c67d3
+3	1019	783658380	CMakeFiles/yolov8ncnn.dir/ndkcamera.cpp.o	6c7440cf5a7d440f

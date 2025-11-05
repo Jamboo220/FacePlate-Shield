@@ -1,0 +1,11 @@
+# ninja log v5
+7	2072	782978299	CMakeFiles/yolov8ncnn.dir/yolov8ncnn.cpp.o	86758446e3987a55
+1	2078	782978299	CMakeFiles/yolov8ncnn.dir/ndkcamera.cpp.o	729ed93308f26488
+12	2219	782978300	CMakeFiles/yolov8ncnn.dir/yolo.cpp.o	cd28763eaff01367
+2219	2724	782978300	C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/build/intermediates/cxx/Debug/5k1j2e2z/obj/arm64-v8a/libyolov8ncnn.so	17e6c391588457cd
+3	1251	783613696	CMakeFiles/yolov8ncnn.dir/yolov8ncnn.cpp.o	86758446e3987a55
+1251	2288	783613697	C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/build/intermediates/cxx/Debug/5k1j2e2z/obj/arm64-v8a/libyolov8ncnn.so	17e6c391588457cd
+4	1051	783613834	CMakeFiles/yolov8ncnn.dir/yolo.cpp.o	cd28763eaff01367
+1052	1281	783613834	C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/build/intermediates/cxx/Debug/5k1j2e2z/obj/arm64-v8a/libyolov8ncnn.so	17e6c391588457cd
+3	966	783613860	CMakeFiles/yolov8ncnn.dir/yolo.cpp.o	cd28763eaff01367
+966	1190	783613860	C:/Users/jamboo/Desktop/android_yolov8_ncnn/ncnn-android-yolov8-main/FacePlate Shield/app/build/intermediates/cxx/Debug/5k1j2e2z/obj/arm64-v8a/libyolov8ncnn.so	17e6c391588457cd

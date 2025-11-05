@@ -1,0 +1,13 @@
+C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\jni\CMakeLists.txt
+C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\jni\ncnn-20240410-android-vulkan\arm64-v8a\lib\cmake\glslang\glslang-config-version.cmake
+C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\jni\ncnn-20240410-android-vulkan\arm64-v8a\lib\cmake\glslang\glslang-config.cmake
+C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\jni\ncnn-20240410-android-vulkan\arm64-v8a\lib\cmake\glslang\glslang-targets-release.cmake
+C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\jni\ncnn-20240410-android-vulkan\arm64-v8a\lib\cmake\glslang\glslang-targets.cmake
+C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\jni\ncnn-20240410-android-vulkan\arm64-v8a\lib\cmake\ncnn\ncnn-release.cmake
+C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\jni\ncnn-20240410-android-vulkan\arm64-v8a\lib\cmake\ncnn\ncnn.cmake
+C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\jni\ncnn-20240410-android-vulkan\arm64-v8a\lib\cmake\ncnn\ncnnConfig.cmake
+C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\jni\opencv-4.5.1-android-sdk\sdk\native\jni\abi-arm64-v8a\OpenCVConfig.cmake
+C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\jni\opencv-4.5.1-android-sdk\sdk\native\jni\abi-arm64-v8a\OpenCVModules-release.cmake
+C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\jni\opencv-4.5.1-android-sdk\sdk\native\jni\abi-arm64-v8a\OpenCVModules.cmake
+C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\jni\opencv-4.5.1-android-sdk\sdk\native\jni\OpenCVConfig-version.cmake
+C:\Users\jamboo\Desktop\android_yolov8_ncnn\ncnn-android-yolov8-main\FacePlate Shield\app\src\main\jni\opencv-4.5.1-android-sdk\sdk\native\jni\OpenCVConfig.cmake
