@@ -1,0 +1,6 @@
+<resources>
+    <!-- 一个仅移除标题栏，但保留状态栏的主题 -->
+    <style name="AppTheme.NoTitle" parent="android:Theme.Light.NoTitleBar">
+        <!-- 这里可以添加其他自定义样式 -->
+    </style>
+</resources>
